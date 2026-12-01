@@ -92,4 +92,9 @@ def main():
     payload={"updated_at":datetime.now(timezone.utc).isoformat(),"articles":articles}
     OUT.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding='utf-8')
     print(f'Wrote {len(articles)} articles to {OUT}')
+    try:
+        from build_archives import main as build_archives
+        build_archives()
+    except Exception as e:
+        print('Archive build skipped:', e)
 if __name__=='__main__':main()
