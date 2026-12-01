@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-01T18:14:31.295167+00:00",
+  "updated_at": "2026-12-01T20:21:19.739762+00:00",
   "articles": [
+    {
+      "id": "df997dde8089",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-01T20:16:23+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "dadeae11be2c",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T20:11:18+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "0c3d48869803",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-01T18:59:25+00:00",
+      "date_label": "Dec 01, 2026"
+    },
     {
       "id": "6065a881a063",
       "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
@@ -866,36 +896,6 @@
       "title": "How Good Are Coding Agents at Automatic Algorithm Design?",
       "summary": "arXiv:2611.36339v1 Announce Type: new Abstract: High-performance solvers for combinatorial optimization problems typically rely on human expert design. Most existing approaches to automatic heuristic design with large language models (LLMs) use predefined evolutionary or…",
       "url": "https://arxiv.org/abs/2611.36339",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "9d1c8996584e",
-      "title": "GameAtlas: Bringing LLM Agents Back to Basics in Visual Coding and Spatial Reasoning for Game Development",
-      "summary": "arXiv:2611.36351v1 Announce Type: new Abstract: Games are a compelling showcase for frontier coding agents. The result is immediately visible and playable, while building a complete game demands long-horizon visual coding and spatial reasoning. Existing game-generation…",
-      "url": "https://arxiv.org/abs/2611.36351",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "3967b06449e8",
-      "title": "BlenderFaceBench: Evaluating Multimodal Coding Agents on Interactive Fine-Grained 3D Head Reconstruction",
-      "summary": "arXiv:2611.36353v1 Announce Type: new Abstract: We introduce BlenderFaceBench, an interactive benchmark for evaluating the fine-grained 3D geometry reconstruction capabilities of multimodal coding agents. The benchmark contains 130 canonicalized heads across four data domains:…",
-      "url": "https://arxiv.org/abs/2611.36353",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "fd02c83b13be",
-      "title": "ProvenanceTrace: Atomic Claim Verification Across Financial and Open-Domain AI Systems",
-      "summary": "arXiv:2611.36371v1 Announce Type: new Abstract: Enterprise use of Large Language Models (LLMs) is expanding rapidly, but high-stakes deployment in enterprise information systems (EIS), especially in domains like finance, remains constrained by auditability and accountability…",
-      "url": "https://arxiv.org/abs/2611.36371",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-01T05:00:00+00:00",

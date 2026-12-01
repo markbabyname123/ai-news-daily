@@ -2,6 +2,36 @@
   "date": "2026-12-01",
   "articles": [
     {
+      "id": "df997dde8089",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-01T20:16:23+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "dadeae11be2c",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T20:11:18+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "0c3d48869803",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-01T18:59:25+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
       "id": "6065a881a063",
       "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
       "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
