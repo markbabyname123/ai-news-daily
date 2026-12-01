@@ -2,6 +2,36 @@
   "date": "2026-12-01",
   "articles": [
     {
+      "id": "1b51d121d5cc",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell”…",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-01T10:25:16+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "13feb7d0d786",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T08:30:00+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "812e6766f5b0",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
       "id": "7aa7b9d643d1",
       "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
       "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence.…",

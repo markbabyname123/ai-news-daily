@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-01T08:38:58.452569+00:00",
+  "updated_at": "2026-12-01T10:37:44.118464+00:00",
   "articles": [
+    {
+      "id": "1b51d121d5cc",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell”…",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-01T10:25:16+00:00",
+      "date_label": "Dec 01, 2026"
+    },
     {
       "id": "13feb7d0d786",
       "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
@@ -886,16 +896,6 @@
       "title": "Solving Partially Observable Safety Games via Symbolic Memory Abstractions",
       "summary": "arXiv:2611.36583v1 Announce Type: new Abstract: Partially observable safety games formalize reactive synthesis problems in which a program must make safe choices despite having incomplete information about the underlying state. In such games, correctness often depends not only…",
       "url": "https://arxiv.org/abs/2611.36583",
-      "source": " arXiv AI",
-      "category": "Policy",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "e9af51a6bc02",
-      "title": "Planning with Expected Free Energy in Learned World Models",
-      "summary": "arXiv:2611.36588v1 Announce Type: new Abstract: An agent that learns a model of its environment from scratch has to choose which data to collect. When the reward is sparse, the reward is no help with that choice until the agent has found the goal. Active inference adds a reason…",
-      "url": "https://arxiv.org/abs/2611.36588",
       "source": " arXiv AI",
       "category": "Policy",
       "published_at": "2026-12-01T05:00:00+00:00",
