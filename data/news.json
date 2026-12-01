@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-01T20:21:19.739762+00:00",
+  "updated_at": "2026-12-01T23:55:10.527112+00:00",
   "articles": [
+    {
+      "id": "019b4423fc9b",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T23:45:58+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "0f0a03a9cc04",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T23:25:16+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "a6ccc727bec6",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T21:31:12+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "8608788bddf0",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-01T21:21:29+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "0ca25331429c",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T20:50:04+00:00",
+      "date_label": "Dec 01, 2026"
+    },
     {
       "id": "df997dde8089",
       "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
@@ -846,56 +896,6 @@
       "title": "SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents",
       "summary": "arXiv:2611.36290v1 Announce Type: new Abstract: Vision-Language Model (VLM)-based GUI agents operate in multi-turn cycles, observing the screen and determining the next action. This process is computationally expensive: accumulating screenshots incurs substantial prefill…",
       "url": "https://arxiv.org/abs/2611.36290",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "5825b8012c6b",
-      "title": "TRU-PULSE: Population Understanding through Longitudinal Synthesis of Evidence",
-      "summary": "arXiv:2611.36310v1 Announce Type: new Abstract: Real-world clinical data is longitudinal. Over many visits, patients build long histories of notes, diagnoses, and treatments that together form a patient journey. These journeys enable investigation of longitudinal clinical…",
-      "url": "https://arxiv.org/abs/2611.36310",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "d4b20b35f057",
-      "title": "Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks",
-      "summary": "arXiv:2611.36322v1 Announce Type: new Abstract: LLM agents solve a wide range of digital tasks, and benchmarks now report high success on requests that span several applications and many steps. However, much of that work is repetitive: a user asks for the same kind of change…",
-      "url": "https://arxiv.org/abs/2611.36322",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "9a78390c1483",
-      "title": "EnRealWorld: 4D World Creation as Agentic Engineering",
-      "summary": "arXiv:2611.36327v1 Announce Type: new Abstract: Interactive 4D worlds provide controllable environments for Physical AI, but visual realism and successful demonstration replay do not ensure reliable behavior under sustained interaction or external intervention. Creating…",
-      "url": "https://arxiv.org/abs/2611.36327",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "ad6878cca324",
-      "title": "Patient Journey Insight Benchmark: Synthetic Longitudinal Records for Cross-Note Clinical Reasoning",
-      "summary": "arXiv:2611.36337v1 Announce Type: new Abstract: Understanding a patient's clinical journey often requires connecting evidence distributed across encounters, yet few benchmarks evaluate systems on such longitudinal patterns. We introduce the Patient Journey Insight Benchmark, a…",
-      "url": "https://arxiv.org/abs/2611.36337",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "319310c3eb10",
-      "title": "How Good Are Coding Agents at Automatic Algorithm Design?",
-      "summary": "arXiv:2611.36339v1 Announce Type: new Abstract: High-performance solvers for combinatorial optimization problems typically rely on human expert design. Most existing approaches to automatic heuristic design with large language models (LLMs) use predefined evolutionary or…",
-      "url": "https://arxiv.org/abs/2611.36339",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-01T05:00:00+00:00",
