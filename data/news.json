@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-01T10:44:33.337415+00:00",
+  "updated_at": "2026-12-01T12:27:44.924212+00:00",
   "articles": [
+    {
+      "id": "869fa5709944",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more…",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-01T12:00:00+00:00",
+      "date_label": "Dec 01, 2026"
+    },
     {
       "id": "1b51d121d5cc",
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
@@ -888,16 +898,6 @@
       "url": "https://arxiv.org/abs/2611.36517",
       "source": " arXiv AI",
       "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "aa712fc817bf",
-      "title": "Solving Partially Observable Safety Games via Symbolic Memory Abstractions",
-      "summary": "arXiv:2611.36583v1 Announce Type: new Abstract: Partially observable safety games formalize reactive synthesis problems in which a program must make safe choices despite having incomplete information about the underlying state. In such games, correctness often depends not only…",
-      "url": "https://arxiv.org/abs/2611.36583",
-      "source": " arXiv AI",
-      "category": "Policy",
       "published_at": "2026-12-01T05:00:00+00:00",
       "date_label": "Dec 01, 2026"
     }
