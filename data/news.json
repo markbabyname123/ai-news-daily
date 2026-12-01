@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-01T12:27:44.924212+00:00",
+  "updated_at": "2026-12-01T16:14:59.089367+00:00",
   "articles": [
+    {
+      "id": "fbdc02e0bded",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T16:01:24+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "4429878c784d",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-01T15:56:55+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "167cc122864d",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-01T15:50:26+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "284377c1a768",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T15:10:22+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "2e90d8a4a2f7",
+      "title": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more…",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-01T15:00:00+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "80d45f56748b",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T14:00:00+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "7796d838d191",
+      "title": "Securing the enterprise with AI detection and response",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which…",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-01T13:00:00+00:00",
+      "date_label": "Dec 01, 2026"
+    },
     {
       "id": "869fa5709944",
       "title": "Raising the stakes for enterprise networks with AI modernization",
@@ -14,7 +84,7 @@
     {
       "id": "1b51d121d5cc",
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell”…",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a…",
       "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
       "source": "MIT Technology Review AI",
       "category": "Research",
@@ -828,76 +898,6 @@
       "url": "https://arxiv.org/abs/2611.36404",
       "source": " arXiv AI",
       "category": "Policy",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "1e2b7231cfdf",
-      "title": "Hierarchical Distance Decomposition for Minimum-Action-Distance Estimation",
-      "summary": "arXiv:2611.36430v1 Announce Type: new Abstract: Estimating how many actions are needed for an agent to move between distant states is difficult. The Minimum Action Distance (MAD) formalizes this quantity, but approximations learned from experience can be locally accurate yet…",
-      "url": "https://arxiv.org/abs/2611.36430",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "dc80fcad3d7c",
-      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
-      "summary": "arXiv:2611.36464v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect exploration, information…",
-      "url": "https://arxiv.org/abs/2611.36464",
-      "source": " arXiv AI",
-      "category": "Startups",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "4b12480992da",
-      "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
-      "summary": "arXiv:2611.36487v1 Announce Type: new Abstract: Research idea generation aims to produce research ideas that can be developed into publication-worthy research projects. However, as large language model (LLM)-based systems generate research ideas at scale, the central bottleneck…",
-      "url": "https://arxiv.org/abs/2611.36487",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "4d9200c237f0",
-      "title": "ContraRetrieve: Counterexample-Guided Evidence Retrievalfor Faithful Chest Radiograph Reports",
-      "summary": "arXiv:2611.36500v1 Announce Type: new Abstract: Retrieving similar radiology reports does not ensure that a generated report faithfully represents the patient image. We evaluated ContraRetrieve, a retrieval and verification framework that challenges proposed findings with…",
-      "url": "https://arxiv.org/abs/2611.36500",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "00e191709717",
-      "title": "LesionGuard-CT: Task-Constrained Sparse-ViewReconstruction for Reliable Pulmonary Nodule Measurement",
-      "summary": "arXiv:2611.36508v1 Announce Type: new Abstract: Image-quality improvements after sparse-view computed tomography (CT) reconstruction do not necessarily preserve clinically relevant pulmonary nodule measurements.We assessed LesionGuard-CT, which combines projection consistency…",
-      "url": "https://arxiv.org/abs/2611.36508",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "1704e977d372",
-      "title": "RScale: Routing-Aware Token-Adaptive Output Correction for Dynamic Expert Skipping in Mixture-of-Experts LLMs",
-      "summary": "arXiv:2611.36514v1 Announce Type: new Abstract: Dynamic expert skipping reduces the inference cost of Mixture-of-Experts (MoE) LLMs by executing only a token-dependent subset of the top-$k$ routed experts. Renormalizing the router weights over the surviving experts keeps the…",
-      "url": "https://arxiv.org/abs/2611.36514",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "3201186d5da0",
-      "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
-      "summary": "arXiv:2611.36517v1 Announce Type: new Abstract: Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended…",
-      "url": "https://arxiv.org/abs/2611.36517",
-      "source": " arXiv AI",
-      "category": "Research",
       "published_at": "2026-12-01T05:00:00+00:00",
       "date_label": "Dec 01, 2026"
     }
