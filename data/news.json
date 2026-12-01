@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-01T05:22:42.165738+00:00",
+  "updated_at": "2026-12-01T08:38:58.452569+00:00",
   "articles": [
+    {
+      "id": "13feb7d0d786",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T08:30:00+00:00",
+      "date_label": "Dec 01, 2026"
+    },
+    {
+      "id": "812e6766f5b0",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "date_label": "Dec 01, 2026"
+    },
     {
       "id": "7aa7b9d643d1",
       "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
@@ -878,26 +898,6 @@
       "url": "https://arxiv.org/abs/2611.36588",
       "source": " arXiv AI",
       "category": "Policy",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "c0f774f4400d",
-      "title": "Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools",
-      "summary": "arXiv:2611.36609v1 Announce Type: new Abstract: Zero-knowledge proofs enable verifying computation without revealing the underlying datasets. Recent studies have demonstrated the practicality of such frameworks for critical application domains such as healthcare. However,…",
-      "url": "https://arxiv.org/abs/2611.36609",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-01T05:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "931606153101",
-      "title": "Error Propagation in AI Medical Note Transcription: A Controlled Perturbation Study",
-      "summary": "arXiv:2611.36616v1 Announce Type: new Abstract: Medical note transcription converts medical conversations or notes into structured fields, such as drug names, doses, and frequencies. Tools like cTAKES, Med7, and systems based on large language models (LLMs) are used for this…",
-      "url": "https://arxiv.org/abs/2611.36616",
-      "source": " arXiv AI",
-      "category": "Research",
       "published_at": "2026-12-01T05:00:00+00:00",
       "date_label": "Dec 01, 2026"
     }
