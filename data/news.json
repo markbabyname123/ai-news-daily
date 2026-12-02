@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-02T20:07:40.208519+00:00",
+  "updated_at": "2026-12-02T22:07:47.517679+00:00",
   "articles": [
+    {
+      "id": "92c8a776335a",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-02T20:46:53+00:00",
+      "date_label": "Dec 02, 2026"
+    },
     {
       "id": "b29cd02dde08",
       "title": "The demand for frontier intelligence",
@@ -74,7 +84,7 @@
     {
       "id": "b2e297b851d6",
       "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
       "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
       "source": "TechCrunch AI",
       "category": "ChatGPT",
@@ -84,7 +94,7 @@
     {
       "id": "48e73841b742",
       "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "source": "TechCrunch AI",
       "category": "Startups",
@@ -93,22 +103,12 @@
     },
     {
       "id": "eb890834b9db",
-      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
       "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
       "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-02T13:01:50+00:00",
-      "date_label": "Dec 02, 2026"
-    },
-    {
-      "id": "50927a770eb8",
-      "title": "Motional goes driverless in Las Vegas",
-      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-02T13:00:00+00:00",
       "date_label": "Dec 02, 2026"
     },
     {
@@ -122,12 +122,42 @@
       "date_label": "Dec 02, 2026"
     },
     {
+      "id": "50927a770eb8",
+      "title": "Motional goes driverless in Las Vegas",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-02T13:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "1e64b36b869d",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
+      "published_at": "2026-12-02T01:05:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
       "id": "02aec8b53abe",
       "title": "Bringing dots to more people in ChatGPT",
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI News",
       "category": "ChatGPT",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "8fe571ad384e",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
       "published_at": "2026-12-02T00:00:00+00:00",
       "date_label": "Dec 02, 2026"
     },
@@ -239,16 +269,6 @@
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-01T16:30:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "fbdc02e0bded",
-      "title": "Google expands its tools for publishers as search traffic dries up",
-      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-01T16:01:24+00:00",
       "date_label": "Dec 01, 2026"
     },
     {
@@ -482,22 +502,22 @@
       "date_label": "Nov 24, 2026"
     },
     {
-      "id": "a3c9028eefd6",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI News",
-      "category": "ChatGPT",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "date_label": "Nov 24, 2026"
-    },
-    {
       "id": "7e14b56be674",
       "title": "How Intentful uses dots to make more time for growth",
       "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI News",
       "category": "OpenAI",
+      "published_at": "2026-11-24T00:00:00+00:00",
+      "date_label": "Nov 24, 2026"
+    },
+    {
+      "id": "a3c9028eefd6",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
       "published_at": "2026-11-24T00:00:00+00:00",
       "date_label": "Nov 24, 2026"
     },
