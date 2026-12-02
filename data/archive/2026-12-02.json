@@ -2,6 +2,56 @@
   "date": "2026-12-02",
   "articles": [
     {
+      "id": "b29cd02dde08",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "d2fdc11d0eb5",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-02T19:29:16+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "11c889721f61",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-02T17:02:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "f171c9b3b361",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-02T16:55:23+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "cc755601990b",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
       "id": "b63be8ae138d",
       "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "summary": "Open the original source for the full announcement, reporting and context.",
