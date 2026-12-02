@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-02T12:20:27.801866+00:00",
+  "updated_at": "2026-12-02T16:30:26.656184+00:00",
   "articles": [
+    {
+      "id": "b63be8ae138d",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-02T15:59:23+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "8d911eb36001",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-02T15:06:47+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "b2e297b851d6",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "source": "TechCrunch AI",
+      "category": "ChatGPT",
+      "published_at": "2026-12-02T14:35:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "48e73841b742",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "eb890834b9db",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-02T13:01:50+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "50927a770eb8",
+      "title": "Motional goes driverless in Las Vegas",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-02T13:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "155d82526fe9",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-02T13:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "02aec8b53abe",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
     {
       "id": "019b4423fc9b",
       "title": "The unfolding Jensen Huang scandal: a timeline",
@@ -122,16 +202,6 @@
       "date_label": "Dec 01, 2026"
     },
     {
-      "id": "4429878c784d",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-12-01T15:56:55+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
       "id": "167cc122864d",
       "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
       "summary": "Open the original source for the full announcement, reporting and context.",
@@ -232,26 +302,6 @@
       "date_label": "Nov 30, 2026"
     },
     {
-      "id": "d8378069e669",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "source": "TechCrunch AI",
-      "category": "OpenAI",
-      "published_at": "2026-11-30T21:17:40+00:00",
-      "date_label": "Nov 30, 2026"
-    },
-    {
-      "id": "0036f12a16a4",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "source": "TechCrunch AI",
-      "category": "OpenAI",
-      "published_at": "2026-11-30T20:09:28+00:00",
-      "date_label": "Nov 30, 2026"
-    },
-    {
       "id": "b9f0248a9b5b",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields…",
@@ -262,26 +312,6 @@
       "date_label": "Nov 30, 2026"
     },
     {
-      "id": "b991b765853a",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-11-30T17:00:00+00:00",
-      "date_label": "Nov 30, 2026"
-    },
-    {
-      "id": "60eb46be189f",
-      "title": "Google backtracks on controversial AI training policy",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "source": "TechCrunch AI",
-      "category": "Policy",
-      "published_at": "2026-11-30T16:44:41+00:00",
-      "date_label": "Nov 30, 2026"
-    },
-    {
       "id": "09d28c9c71b3",
       "title": "Here’s what you need to know about AI’s potential threat to encryption",
       "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes…",
@@ -289,16 +319,6 @@
       "source": "MIT Technology Review AI",
       "category": "Research",
       "published_at": "2026-11-30T16:40:30+00:00",
-      "date_label": "Nov 30, 2026"
-    },
-    {
-      "id": "54c0abd8cb00",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-11-30T16:15:45+00:00",
       "date_label": "Nov 30, 2026"
     },
     {
@@ -452,10 +472,10 @@
       "date_label": "Nov 24, 2026"
     },
     {
-      "id": "7e14b56be674",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "89a905d5eae9",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-11-24T00:00:00+00:00",
@@ -472,10 +492,10 @@
       "date_label": "Nov 24, 2026"
     },
     {
-      "id": "89a905d5eae9",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "id": "7e14b56be674",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-11-24T00:00:00+00:00",
