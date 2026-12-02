@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-25",
+  "articles": [
+    {
+      "id": "aa2815536f14",
+      "title": "AI is straining America’s open records systems",
+      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure…",
+      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-11-25T10:00:00+00:00",
+      "date_label": "Nov 25, 2026"
+    },
+    {
+      "id": "df3be113c8ae",
+      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-11-25T00:00:00+00:00",
+      "date_label": "Nov 25, 2026"
+    }
+  ]
+}

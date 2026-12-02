@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-26",
+  "articles": [
+    {
+      "id": "a734da9d3a1d",
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-11-26T11:37:17+00:00",
+      "date_label": "Nov 26, 2026"
+    },
+    {
+      "id": "819f2bb8e324",
+      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/training-swarms",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-11-26T00:00:00+00:00",
+      "date_label": "Nov 26, 2026"
+    }
+  ]
+}

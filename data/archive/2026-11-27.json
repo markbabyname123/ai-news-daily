@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-27",
+  "articles": [
+    {
+      "id": "c2bd79531046",
+      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-11-27T00:00:00+00:00",
+      "date_label": "Nov 27, 2026"
+    }
+  ]
+}
