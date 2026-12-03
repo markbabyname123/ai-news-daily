@@ -2,6 +2,36 @@
   "date": "2026-12-03",
   "articles": [
     {
+      "id": "ab588bf038e2",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-03T14:20:33+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
+      "id": "30c810b4a78b",
+      "title": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users…",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
+      "id": "75746718e51c",
+      "title": "Building for two complementary modes of AI work",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line…",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
       "id": "cbe7fe7c43bf",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
       "summary": "Open the original source for the full announcement, reporting and context.",

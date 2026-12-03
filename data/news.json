@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-03T10:52:34.255061+00:00",
+  "updated_at": "2026-12-03T14:28:10.687294+00:00",
   "articles": [
+    {
+      "id": "ab588bf038e2",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-03T14:20:33+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
+      "id": "30c810b4a78b",
+      "title": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users…",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
+      "id": "75746718e51c",
+      "title": "Building for two complementary modes of AI work",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line…",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "date_label": "Dec 03, 2026"
+    },
     {
       "id": "cbe7fe7c43bf",
       "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -302,16 +332,6 @@
       "date_label": "Dec 01, 2026"
     },
     {
-      "id": "6065a881a063",
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-01T17:45:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
       "id": "0578a492dd71",
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
@@ -482,6 +502,16 @@
       "date_label": "Nov 30, 2026"
     },
     {
+      "id": "edaed740a369",
+      "title": "Evaluating agents entirely on the Hub",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-11-28T00:00:00+00:00",
+      "date_label": "Nov 28, 2026"
+    },
+    {
       "id": "c2bd79531046",
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "summary": "Open the original source for the full announcement, reporting and context.",
@@ -510,16 +540,6 @@
       "category": "Tools",
       "published_at": "2026-11-26T00:00:00+00:00",
       "date_label": "Nov 26, 2026"
-    },
-    {
-      "id": "aa2815536f14",
-      "title": "AI is straining America’s open records systems",
-      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure…",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published_at": "2026-11-25T10:00:00+00:00",
-      "date_label": "Nov 25, 2026"
     },
     {
       "id": "df3be113c8ae",
@@ -589,16 +609,6 @@
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-11-23T21:20:00+00:00",
-      "date_label": "Nov 23, 2026"
-    },
-    {
-      "id": "7c1b7fa479f1",
-      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing.…",
-      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published_at": "2026-11-23T17:36:08+00:00",
       "date_label": "Nov 23, 2026"
     },
     {

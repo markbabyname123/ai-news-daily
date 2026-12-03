@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "articles": [
+    {
+      "id": "edaed740a369",
+      "title": "Evaluating agents entirely on the Hub",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-11-28T00:00:00+00:00",
+      "date_label": "Nov 28, 2026"
+    }
+  ]
+}
