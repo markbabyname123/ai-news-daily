@@ -2,6 +2,26 @@
   "date": "2026-12-03",
   "articles": [
     {
+      "id": "d2473b0fef1d",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-03T19:59:55+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
+      "id": "6c88cc0705e8",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-03T19:52:11+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
       "id": "99b5421dfae2",
       "title": "‘The board did not ask me to leave,’ Jensen Huang says",
       "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
@@ -99,6 +119,26 @@
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-03T14:00:00+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
+      "id": "945434b71ed2",
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
+      "id": "3e66faa090f5",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI News",
+      "category": "Policy",
+      "published_at": "2026-12-03T08:00:00+00:00",
       "date_label": "Dec 03, 2026"
     },
     {

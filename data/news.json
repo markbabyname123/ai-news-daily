@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-03T18:10:59.706723+00:00",
+  "updated_at": "2026-12-03T20:09:21.194375+00:00",
   "articles": [
+    {
+      "id": "d2473b0fef1d",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-03T19:59:55+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
+      "id": "6c88cc0705e8",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-03T19:52:11+00:00",
+      "date_label": "Dec 03, 2026"
+    },
     {
       "id": "99b5421dfae2",
       "title": "‘The board did not ask me to leave,’ Jensen Huang says",
@@ -99,6 +119,26 @@
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-03T14:00:00+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
+      "id": "945434b71ed2",
+      "title": "How we measure alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
+      "id": "3e66faa090f5",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "OpenAI News",
+      "category": "Policy",
+      "published_at": "2026-12-03T08:00:00+00:00",
       "date_label": "Dec 03, 2026"
     },
     {
@@ -282,22 +322,22 @@
       "date_label": "Dec 02, 2026"
     },
     {
-      "id": "02aec8b53abe",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI News",
-      "category": "ChatGPT",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "date_label": "Dec 02, 2026"
-    },
-    {
       "id": "b0b0d8a03e09",
       "title": "Momentic builds software tests that adapt as products change",
       "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "url": "https://openai.com/business/customer-stories/momentic",
       "source": "OpenAI News",
       "category": "OpenAI",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "02aec8b53abe",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
       "published_at": "2026-12-02T00:00:00+00:00",
       "date_label": "Dec 02, 2026"
     },
@@ -319,26 +359,6 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-01T23:45:58+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "0f0a03a9cc04",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-01T23:25:16+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "a6ccc727bec6",
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-01T21:31:12+00:00",
       "date_label": "Dec 01, 2026"
     },
     {
@@ -582,16 +602,6 @@
       "date_label": "Nov 24, 2026"
     },
     {
-      "id": "7e14b56be674",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "date_label": "Nov 24, 2026"
-    },
-    {
       "id": "a3c9028eefd6",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
@@ -606,6 +616,16 @@
       "title": "How iFood scales coding agents across 15,000 repositories",
       "summary": "Open the original source for the full announcement, reporting and context.",
       "url": "https://openai.com/business/customer-stories/ifood",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-11-24T00:00:00+00:00",
+      "date_label": "Nov 24, 2026"
+    },
+    {
+      "id": "7e14b56be674",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-11-24T00:00:00+00:00",
