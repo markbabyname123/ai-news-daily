@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-03T02:37:33.032352+00:00",
+  "updated_at": "2026-12-03T06:35:33.105146+00:00",
   "articles": [
+    {
+      "id": "cbe7fe7c43bf",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-03T05:01:31+00:00",
+      "date_label": "Dec 03, 2026"
+    },
     {
       "id": "98225834297b",
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
@@ -149,6 +159,16 @@
       "source": "TechCrunch AI",
       "category": "OpenAI",
       "published_at": "2026-12-02T13:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "5bd1befd09e0",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-02T08:00:00+00:00",
       "date_label": "Dec 02, 2026"
     },
     {
@@ -532,10 +552,10 @@
       "date_label": "Nov 24, 2026"
     },
     {
-      "id": "7e14b56be674",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "89a905d5eae9",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-11-24T00:00:00+00:00",
@@ -552,10 +572,10 @@
       "date_label": "Nov 24, 2026"
     },
     {
-      "id": "89a905d5eae9",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "id": "7e14b56be674",
+      "title": "How Intentful uses dots to make more time for growth",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-11-24T00:00:00+00:00",

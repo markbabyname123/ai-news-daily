@@ -142,6 +142,16 @@
       "date_label": "Dec 02, 2026"
     },
     {
+      "id": "5bd1befd09e0",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
       "id": "1e64b36b869d",
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
       "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",

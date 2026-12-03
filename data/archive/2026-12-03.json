@@ -2,6 +2,16 @@
   "date": "2026-12-03",
   "articles": [
     {
+      "id": "cbe7fe7c43bf",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-03T05:01:31+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
       "id": "98225834297b",
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
