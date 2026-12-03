@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-03T22:03:39.252569+00:00",
+  "updated_at": "2026-12-03T23:57:30.579472+00:00",
   "articles": [
+    {
+      "id": "b13ba83398a6",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-03T22:22:38+00:00",
+      "date_label": "Dec 03, 2026"
+    },
     {
       "id": "d2473b0fef1d",
       "title": "The most important indicator in AI hasn’t turned red yet",
@@ -64,7 +74,7 @@
     {
       "id": "c3acc5dacdc8",
       "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "summary": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
       "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
       "source": "TechCrunch AI",
       "category": "Startups",
@@ -888,16 +898,6 @@
       "url": "https://arxiv.org/abs/2612.03981",
       "source": " arXiv AI",
       "category": "Policy",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "date_label": "Dec 03, 2026"
-    },
-    {
-      "id": "2acdf4559689",
-      "title": "ImpliCue: A Benchmark for Implicit Personal Attribute Inference from Conversational Cues",
-      "summary": "arXiv:2612.04019v1 Announce Type: new Abstract: LLM-based assistants can infer personal attributes from indirect conversational cues, even when users do not explicitly disclose them. Evaluating this privacy risk requires distinguishing correct predictions from those supported by…",
-      "url": "https://arxiv.org/abs/2612.04019",
-      "source": " arXiv AI",
-      "category": "Research",
       "published_at": "2026-12-03T05:00:00+00:00",
       "date_label": "Dec 03, 2026"
     }

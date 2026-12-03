@@ -2,6 +2,16 @@
   "date": "2026-12-03",
   "articles": [
     {
+      "id": "b13ba83398a6",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-03T22:22:38+00:00",
+      "date_label": "Dec 03, 2026"
+    },
+    {
       "id": "d2473b0fef1d",
       "title": "The most important indicator in AI hasn’t turned red yet",
       "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
