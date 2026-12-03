@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02T22:07:47.517679+00:00",
+  "updated_at": "2026-12-03T00:06:26.869059+00:00",
   "articles": [
     {
       "id": "92c8a776335a",
       "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
       "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "source": "TechCrunch AI",
       "category": "Startups",
@@ -24,7 +24,7 @@
     {
       "id": "d2fdc11d0eb5",
       "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
       "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
       "source": "TechCrunch AI",
       "category": "Startups",
@@ -112,22 +112,22 @@
       "date_label": "Dec 02, 2026"
     },
     {
-      "id": "155d82526fe9",
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "source": "TechCrunch AI",
-      "category": "OpenAI",
-      "published_at": "2026-12-02T13:00:00+00:00",
-      "date_label": "Dec 02, 2026"
-    },
-    {
       "id": "50927a770eb8",
       "title": "Motional goes driverless in Las Vegas",
       "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
       "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
       "source": "TechCrunch AI",
       "category": "Startups",
+      "published_at": "2026-12-02T13:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "155d82526fe9",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
       "published_at": "2026-12-02T13:00:00+00:00",
       "date_label": "Dec 02, 2026"
     },
@@ -580,16 +580,6 @@
       "category": "Tools",
       "published_at": "2026-11-23T00:00:00+00:00",
       "date_label": "Nov 23, 2026"
-    },
-    {
-      "id": "1a10f1676d46",
-      "title": "Perplexity and Intelligence",
-      "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-11-22T00:00:00+00:00",
-      "date_label": "Nov 22, 2026"
     }
   ]
 }
