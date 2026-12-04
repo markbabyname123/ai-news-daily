@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-04T11:12:00.903685+00:00",
+  "updated_at": "2026-12-04T13:33:37.465737+00:00",
   "articles": [
+    {
+      "id": "5be1d72e7c0e",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-04T13:00:00+00:00",
+      "date_label": "Dec 04, 2026"
+    },
     {
       "id": "b311bd5eaa2d",
       "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
@@ -888,16 +898,6 @@
       "url": "https://arxiv.org/abs/2612.05829",
       "source": " arXiv AI",
       "category": "Policy",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "date_label": "Dec 04, 2026"
-    },
-    {
-      "id": "a43092025044",
-      "title": "Using Decision Trees and Neural Networks to assess risk factors towards mediation of IP-related disputes",
-      "summary": "arXiv:2612.05852v1 Announce Type: new Abstract: The use of alternative dispute resolution (ADR) methods for amicable settlement of disputes related to intellectual property can result in substantial benefits for both Intellectual Property (IP) offices and businesses. Such…",
-      "url": "https://arxiv.org/abs/2612.05852",
-      "source": " arXiv AI",
-      "category": "Research",
       "published_at": "2026-12-04T05:00:00+00:00",
       "date_label": "Dec 04, 2026"
     }
