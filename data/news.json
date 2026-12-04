@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-04T21:01:29.053694+00:00",
+  "updated_at": "2026-12-04T23:06:00.105676+00:00",
   "articles": [
+    {
+      "id": "805c523ed4bf",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-04T22:07:35+00:00",
+      "date_label": "Dec 04, 2026"
+    },
+    {
+      "id": "01d91e532b58",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-04T21:02:42+00:00",
+      "date_label": "Dec 04, 2026"
+    },
     {
       "id": "d62c8719f385",
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
@@ -876,26 +896,6 @@
       "title": "Agentic AI over Edge-Cloud Networks: Task-Centric Microservice Orchestration under Communication Constraints",
       "summary": "arXiv:2612.05769v1 Announce Type: new Abstract: Agentic artificial intelligence (AI) is reshaping intelligent services from single-step inference into multi-step workflows, where a high-level user intent is decomposed into a series of interdependent service requests. Since these…",
       "url": "https://arxiv.org/abs/2612.05769",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "date_label": "Dec 04, 2026"
-    },
-    {
-      "id": "af09ec58f088",
-      "title": "Chance-Constrained Flow Optimization",
-      "summary": "arXiv:2612.05770v1 Announce Type: new Abstract: Adapting pre-trained diffusion and flow models to optimize downstream utilities is central to their real-world deployment. Existing steering methods typically optimize average rewards or impose constraints on average properties.…",
-      "url": "https://arxiv.org/abs/2612.05770",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "date_label": "Dec 04, 2026"
-    },
-    {
-      "id": "ebb166558766",
-      "title": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
-      "summary": "arXiv:2612.05774v1 Announce Type: new Abstract: Before an AI agent acts, name the person who can stop it. If the answer is a committee, shared inbox, or \"the business\", accountability is not clearly assigned. This paper presents a traceable, machine-checkable RACI (Responsible,…",
-      "url": "https://arxiv.org/abs/2612.05774",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-04T05:00:00+00:00",
