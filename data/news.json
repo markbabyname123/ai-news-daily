@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-04T17:17:33.942407+00:00",
+  "updated_at": "2026-12-04T19:20:56.897471+00:00",
   "articles": [
+    {
+      "id": "d62c8719f385",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-04T18:52:15+00:00",
+      "date_label": "Dec 04, 2026"
+    },
     {
       "id": "7dd96501f27b",
       "title": "Expanding AI access for California’s public servants",
@@ -886,16 +896,6 @@
       "title": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
       "summary": "arXiv:2612.05774v1 Announce Type: new Abstract: Before an AI agent acts, name the person who can stop it. If the answer is a committee, shared inbox, or \"the business\", accountability is not clearly assigned. This paper presents a traceable, machine-checkable RACI (Responsible,…",
       "url": "https://arxiv.org/abs/2612.05774",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-04T05:00:00+00:00",
-      "date_label": "Dec 04, 2026"
-    },
-    {
-      "id": "b0bffa947e27",
-      "title": "Plato: A Conversational Multimodal Chatbot for Real-World Meal Logging and Nutrition Analysis",
-      "summary": "arXiv:2612.05792v1 Announce Type: new Abstract: Accurately recording dietary intake is vital for consumer health and nutritional epidemiology. Studies often use surveys or recalls to track dietary intake, but image-based logs are popular among consumers due to their low user…",
-      "url": "https://arxiv.org/abs/2612.05792",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-04T05:00:00+00:00",
