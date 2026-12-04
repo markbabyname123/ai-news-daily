@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-03T23:57:30.579472+00:00",
+  "updated_at": "2026-12-04T02:31:27.538261+00:00",
   "articles": [
+    {
+      "id": "458d16cbba8b",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-04T00:35:52+00:00",
+      "date_label": "Dec 04, 2026"
+    },
+    {
+      "id": "e8cc8d69a165",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-04T00:14:12+00:00",
+      "date_label": "Dec 04, 2026"
+    },
+    {
+      "id": "5eca8860eaeb",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "date_label": "Dec 04, 2026"
+    },
     {
       "id": "b13ba83398a6",
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
@@ -866,36 +896,6 @@
       "title": "\"I Know Better Than You\" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
       "summary": "arXiv:2612.03914v1 Announce Type: new Abstract: When a business user gives a language model a lawful, clear work order -- drafting negotiated payment terms, writing an HR policy, or updating an internal API -- the model should either write what was requested or clearly separate…",
       "url": "https://arxiv.org/abs/2612.03914",
-      "source": " arXiv AI",
-      "category": "Policy",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "date_label": "Dec 03, 2026"
-    },
-    {
-      "id": "e9ab0cb2eacf",
-      "title": "Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry",
-      "summary": "arXiv:2612.03943v1 Announce Type: new Abstract: Dirichlet Flow Matching generates discrete data through integrating a vector field on the probability simplex. At finite step size, this incurs two approximations: an Euler discretization of the conditional flow and averaging…",
-      "url": "https://arxiv.org/abs/2612.03943",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "date_label": "Dec 03, 2026"
-    },
-    {
-      "id": "ba69e6a1784c",
-      "title": "CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models",
-      "summary": "arXiv:2612.03945v1 Announce Type: new Abstract: The real world involves many mechanisms that are difficult for a single world model to capture comprehensively. Consequently, planning agents increasingly compose separately trained heterogeneous world models, each specialising in…",
-      "url": "https://arxiv.org/abs/2612.03945",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-03T05:00:00+00:00",
-      "date_label": "Dec 03, 2026"
-    },
-    {
-      "id": "8ddf2b53d8ac",
-      "title": "From Solving Ability to Solvability: A Two-Stage Verifiable Reward-based Policy Optimization Framework for Math Word Problem Generation",
-      "summary": "arXiv:2612.03981v1 Announce Type: new Abstract: Automatically generating reliable math word problems (MWPs) is both important and challenging. Although recent approaches based on large language models (LLMs) have shown promising progress, they still struggle to guarantee the…",
-      "url": "https://arxiv.org/abs/2612.03981",
       "source": " arXiv AI",
       "category": "Policy",
       "published_at": "2026-12-03T05:00:00+00:00",
