@@ -990,6 +990,16 @@
       "category": "Tools",
       "published_at": "2026-12-04T00:00:00+00:00",
       "date_label": "Dec 04, 2026"
+    },
+    {
+      "id": "d5586bff1aad",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "date_label": "Dec 04, 2026"
     }
   ]
 }
