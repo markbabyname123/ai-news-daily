@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:06:19.394009+00:00",
+  "updated_at": "2026-12-05T13:17:14.487688+00:00",
   "articles": [
     {
       "id": "39c310c23ba3",
@@ -620,16 +620,6 @@
       "category": "Tools",
       "published_at": "2026-11-25T00:00:00+00:00",
       "date_label": "Nov 25, 2026"
-    },
-    {
-      "id": "ac2f786b30f6",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-11-24T13:00:00+00:00",
-      "date_label": "Nov 24, 2026"
     }
   ]
 }
