@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:05:35.242294+00:00",
+  "updated_at": "2026-12-05T11:06:19.394009+00:00",
   "articles": [
     {
       "id": "39c310c23ba3",
@@ -629,16 +629,6 @@
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-11-24T13:00:00+00:00",
-      "date_label": "Nov 24, 2026"
-    },
-    {
-      "id": "7758c04a6293",
-      "title": "Searching for distant planets with Astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-11-24T11:00:00+00:00",
       "date_label": "Nov 24, 2026"
     }
   ]
