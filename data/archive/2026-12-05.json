@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-05",
+  "articles": [
+    {
+      "id": "39c310c23ba3",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-05T01:29:08+00:00",
+      "date_label": "Dec 05, 2026"
+    },
+    {
+      "id": "8070e13f8298",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-05T00:14:47+00:00",
+      "date_label": "Dec 05, 2026"
+    }
+  ]
+}
