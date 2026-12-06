@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-06T19:06:20.495061+00:00",
+  "updated_at": "2026-12-06T21:00:33.920197+00:00",
   "articles": [
+    {
+      "id": "5a04c1dedace",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-06T20:29:22+00:00",
+      "date_label": "Dec 06, 2026"
+    },
     {
       "id": "91ae6dc2d53c",
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
@@ -249,16 +259,6 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-03T15:48:02+00:00",
-      "date_label": "Dec 03, 2026"
-    },
-    {
-      "id": "1e09a476ae1e",
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-03T15:17:42+00:00",
       "date_label": "Dec 03, 2026"
     },
     {
