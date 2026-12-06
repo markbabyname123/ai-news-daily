@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-06T21:00:33.920197+00:00",
+  "updated_at": "2026-12-06T22:57:37.012540+00:00",
   "articles": [
+    {
+      "id": "2a85c7e34ed3",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-06T21:42:49+00:00",
+      "date_label": "Dec 06, 2026"
+    },
+    {
+      "id": "b6ed7718b1b9",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "This was probably inevitable.",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-06T21:03:40+00:00",
+      "date_label": "Dec 06, 2026"
+    },
     {
       "id": "5a04c1dedace",
       "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
@@ -232,16 +252,6 @@
       "date_label": "Dec 03, 2026"
     },
     {
-      "id": "84c0f1c5bed1",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-03T16:27:49+00:00",
-      "date_label": "Dec 03, 2026"
-    },
-    {
       "id": "c86dc9c84cf7",
       "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "summary": "Open the original source for the full announcement, reporting and context.",
@@ -249,16 +259,6 @@
       "source": "Hugging Face Blog",
       "category": "Tools",
       "published_at": "2026-12-03T15:55:32+00:00",
-      "date_label": "Dec 03, 2026"
-    },
-    {
-      "id": "c3acc5dacdc8",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-03T15:48:02+00:00",
       "date_label": "Dec 03, 2026"
     },
     {
