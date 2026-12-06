@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:56:26.139961+00:00",
+  "updated_at": "2026-12-06T01:26:20.138839+00:00",
   "articles": [
     {
       "id": "30dcb36e482c",
@@ -620,16 +620,6 @@
       "category": "Tools",
       "published_at": "2026-11-26T00:00:00+00:00",
       "date_label": "Nov 26, 2026"
-    },
-    {
-      "id": "df3be113c8ae",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-11-25T00:00:00+00:00",
-      "date_label": "Nov 25, 2026"
     }
   ]
 }
