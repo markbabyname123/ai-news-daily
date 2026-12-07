@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-07T19:37:59.551589+00:00",
+  "updated_at": "2026-12-07T21:11:02.501149+00:00",
   "articles": [
+    {
+      "id": "99aa42efd920",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-07T20:00:00+00:00",
+      "date_label": "Dec 07, 2026"
+    },
     {
       "id": "8357303e61c7",
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -13,7 +23,7 @@
     },
     {
       "id": "659e4dfa9d3f",
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
       "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "source": "TechCrunch AI",
@@ -888,16 +898,6 @@
       "url": "https://arxiv.org/abs/2612.07771",
       "source": " arXiv AI",
       "category": "Startups",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "date_label": "Dec 07, 2026"
-    },
-    {
-      "id": "0807bbec43fc",
-      "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
-      "summary": "arXiv:2612.07780v1 Announce Type: new Abstract: Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how…",
-      "url": "https://arxiv.org/abs/2612.07780",
-      "source": " arXiv AI",
-      "category": "Research",
       "published_at": "2026-12-07T05:00:00+00:00",
       "date_label": "Dec 07, 2026"
     }

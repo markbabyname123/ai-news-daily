@@ -2,6 +2,16 @@
   "date": "2026-12-07",
   "articles": [
     {
+      "id": "99aa42efd920",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-07T20:00:00+00:00",
+      "date_label": "Dec 07, 2026"
+    },
+    {
       "id": "8357303e61c7",
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely…",
