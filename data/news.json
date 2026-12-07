@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-07T21:11:02.501149+00:00",
+  "updated_at": "2026-12-07T23:18:31.717769+00:00",
   "articles": [
+    {
+      "id": "25e08989eeb4",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-07T21:23:35+00:00",
+      "date_label": "Dec 07, 2026"
+    },
     {
       "id": "99aa42efd920",
       "title": "Suno wants to redefine what counts as AI-generated music with new label",
@@ -888,16 +898,6 @@
       "url": "https://arxiv.org/abs/2612.07766",
       "source": " arXiv AI",
       "category": "Research",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "date_label": "Dec 07, 2026"
-    },
-    {
-      "id": "bb5862f09f2b",
-      "title": "Agent One Technical Report",
-      "summary": "arXiv:2612.07771v1 Announce Type: new Abstract: Agent One is an AI-native imaging platform that integrates a picture archiving and communication system (PACS), a radiology information system (RIS), and a DICOM viewer with embedded artificial intelligence (AI) tools. This…",
-      "url": "https://arxiv.org/abs/2612.07771",
-      "source": " arXiv AI",
-      "category": "Startups",
       "published_at": "2026-12-07T05:00:00+00:00",
       "date_label": "Dec 07, 2026"
     }
