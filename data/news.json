@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T22:57:37.012540+00:00",
+  "updated_at": "2026-12-07T01:29:36.141381+00:00",
   "articles": [
     {
       "id": "2a85c7e34ed3",
@@ -609,16 +609,6 @@
       "source": "Hugging Face Blog",
       "category": "Tools",
       "published_at": "2026-11-26T11:37:17+00:00",
-      "date_label": "Nov 26, 2026"
-    },
-    {
-      "id": "819f2bb8e324",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-11-26T00:00:00+00:00",
       "date_label": "Nov 26, 2026"
     }
   ]
