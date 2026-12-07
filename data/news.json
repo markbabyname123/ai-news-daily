@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-07T15:21:01.664190+00:00",
+  "updated_at": "2026-12-07T17:15:35.898495+00:00",
   "articles": [
+    {
+      "id": "659e4dfa9d3f",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch AI",
+      "category": "ChatGPT",
+      "published_at": "2026-12-07T15:47:33+00:00",
+      "date_label": "Dec 07, 2026"
+    },
     {
       "id": "1649b7dd8847",
       "title": "Tesla, SpaceX call off merger over disagreements on valuation",
@@ -886,16 +896,6 @@
       "title": "Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments",
       "summary": "arXiv:2612.07802v1 Announce Type: new Abstract: Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that resample only queries hold the judges fixed and measure within-panel precision alone. We construct a reference-pool interval that…",
       "url": "https://arxiv.org/abs/2612.07802",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "date_label": "Dec 07, 2026"
-    },
-    {
-      "id": "1ed73d333638",
-      "title": "General-purpose language models predict variant effects across molecular systems",
-      "summary": "arXiv:2612.07874v1 Announce Type: new Abstract: General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as…",
-      "url": "https://arxiv.org/abs/2612.07874",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-07T05:00:00+00:00",
