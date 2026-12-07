@@ -2,6 +2,26 @@
   "date": "2026-12-07",
   "articles": [
     {
+      "id": "1649b7dd8847",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-07T14:09:15+00:00",
+      "date_label": "Dec 07, 2026"
+    },
+    {
+      "id": "93be3c001e0b",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "date_label": "Dec 07, 2026"
+    },
+    {
       "id": "42799baf7de6",
       "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
       "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",

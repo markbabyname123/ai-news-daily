@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-07T13:36:00.213223+00:00",
+  "updated_at": "2026-12-07T15:21:01.664190+00:00",
   "articles": [
+    {
+      "id": "1649b7dd8847",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-07T14:09:15+00:00",
+      "date_label": "Dec 07, 2026"
+    },
+    {
+      "id": "93be3c001e0b",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "date_label": "Dec 07, 2026"
+    },
     {
       "id": "42799baf7de6",
       "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
@@ -876,26 +896,6 @@
       "title": "General-purpose language models predict variant effects across molecular systems",
       "summary": "arXiv:2612.07874v1 Announce Type: new Abstract: General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as…",
       "url": "https://arxiv.org/abs/2612.07874",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "date_label": "Dec 07, 2026"
-    },
-    {
-      "id": "65fdb4847662",
-      "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
-      "summary": "arXiv:2612.07885v1 Announce Type: new Abstract: We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2,…",
-      "url": "https://arxiv.org/abs/2612.07885",
-      "source": " arXiv AI",
-      "category": "Policy",
-      "published_at": "2026-12-07T05:00:00+00:00",
-      "date_label": "Dec 07, 2026"
-    },
-    {
-      "id": "dbe19438cbf0",
-      "title": "AI Agents Can Self-Govern",
-      "summary": "arXiv:2612.07908v1 Announce Type: new Abstract: AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised…",
-      "url": "https://arxiv.org/abs/2612.07908",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-07T05:00:00+00:00",
