@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-08T17:29:06.943561+00:00",
+  "updated_at": "2026-12-08T19:15:26.044905+00:00",
   "articles": [
+    {
+      "id": "5a794977e42c",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-08T18:04:02+00:00",
+      "date_label": "Dec 08, 2026"
+    },
+    {
+      "id": "c2895cba1ae6",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "date_label": "Dec 08, 2026"
+    },
     {
       "id": "c4b8f21d7862",
       "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
@@ -23,7 +43,7 @@
     },
     {
       "id": "8fefdde18e27",
-      "title": "Google’s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
       "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
       "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
       "source": "TechCrunch AI",
@@ -99,6 +119,16 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-08T11:00:00+00:00",
+      "date_label": "Dec 08, 2026"
+    },
+    {
+      "id": "6e720a665ec5",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-08T08:00:00+00:00",
       "date_label": "Dec 08, 2026"
     },
     {
@@ -239,26 +269,6 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-06T21:03:40+00:00",
-      "date_label": "Dec 06, 2026"
-    },
-    {
-      "id": "5a04c1dedace",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-06T20:29:22+00:00",
-      "date_label": "Dec 06, 2026"
-    },
-    {
-      "id": "91ae6dc2d53c",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-06T16:32:36+00:00",
       "date_label": "Dec 06, 2026"
     },
     {
@@ -442,22 +452,22 @@
       "date_label": "Dec 02, 2026"
     },
     {
-      "id": "b0b0d8a03e09",
-      "title": "Momentic builds software tests that adapt as products change",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "date_label": "Dec 02, 2026"
-    },
-    {
       "id": "02aec8b53abe",
       "title": "Bringing dots to more people in ChatGPT",
       "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "source": "OpenAI News",
       "category": "ChatGPT",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "b0b0d8a03e09",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source": "OpenAI News",
+      "category": "OpenAI",
       "published_at": "2026-12-02T00:00:00+00:00",
       "date_label": "Dec 02, 2026"
     },

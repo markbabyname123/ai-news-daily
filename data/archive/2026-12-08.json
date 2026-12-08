@@ -2,6 +2,26 @@
   "date": "2026-12-08",
   "articles": [
     {
+      "id": "5a794977e42c",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-08T18:04:02+00:00",
+      "date_label": "Dec 08, 2026"
+    },
+    {
+      "id": "c2895cba1ae6",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "date_label": "Dec 08, 2026"
+    },
+    {
       "id": "c4b8f21d7862",
       "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
       "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
@@ -99,6 +119,16 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-08T11:00:00+00:00",
+      "date_label": "Dec 08, 2026"
+    },
+    {
+      "id": "6e720a665ec5",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-08T08:00:00+00:00",
       "date_label": "Dec 08, 2026"
     },
     {
