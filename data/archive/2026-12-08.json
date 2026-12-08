@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-08",
+  "articles": [
+    {
+      "id": "21baa3a3dd6f",
+      "title": "Post-quantum SSH on the Hub",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "date_label": "Dec 08, 2026"
+    }
+  ]
+}
