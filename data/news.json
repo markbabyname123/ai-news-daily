@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:21:30.275668+00:00",
+  "updated_at": "2026-12-08T17:29:06.943561+00:00",
   "articles": [
     {
       "id": "c4b8f21d7862",
@@ -9,6 +9,16 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-08T17:00:38+00:00",
+      "date_label": "Dec 08, 2026"
+    },
+    {
+      "id": "bf46f0cae61e",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will…",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-08T17:00:00+00:00",
       "date_label": "Dec 08, 2026"
     },
     {
@@ -539,16 +549,6 @@
       "source": "MIT Technology Review AI",
       "category": "Research",
       "published_at": "2026-11-30T18:19:07+00:00",
-      "date_label": "Nov 30, 2026"
-    },
-    {
-      "id": "09d28c9c71b3",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes…",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published_at": "2026-11-30T16:40:30+00:00",
       "date_label": "Nov 30, 2026"
     },
     {
