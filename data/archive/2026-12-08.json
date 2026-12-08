@@ -2,6 +2,26 @@
   "date": "2026-12-08",
   "articles": [
     {
+      "id": "846bd283e62f",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-08T15:01:22+00:00",
+      "date_label": "Dec 08, 2026"
+    },
+    {
+      "id": "50454235b460",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch AI",
+      "category": "ChatGPT",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "date_label": "Dec 08, 2026"
+    },
+    {
       "id": "e197f2b6f671",
       "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
       "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
