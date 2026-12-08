@@ -50,6 +50,8 @@ def shell(title, desc, path, body):
   <meta property="og:type" content="website">
   <meta property="og:url" content="{esc(canon)}">
   <link rel="stylesheet" href="/styles.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N5K8QBKHQ1"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-N5K8QBKHQ1');</script>
 </head>
 <body>
 {header}
