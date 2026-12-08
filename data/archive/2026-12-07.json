@@ -970,6 +970,16 @@
       "category": "Research",
       "published_at": "2026-12-07T05:00:00+00:00",
       "date_label": "Dec 07, 2026"
+    },
+    {
+      "id": "d46886757902",
+      "title": "Harness Adapters for All, Now!",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "date_label": "Dec 07, 2026"
     }
   ]
 }
