@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-08T19:15:26.044905+00:00",
+  "updated_at": "2026-12-08T21:03:21.067963+00:00",
   "articles": [
+    {
+      "id": "0f00f1037769",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-08T20:32:13+00:00",
+      "date_label": "Dec 08, 2026"
+    },
+    {
+      "id": "490535f77451",
+      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-08T20:08:46+00:00",
+      "date_label": "Dec 08, 2026"
+    },
+    {
+      "id": "4816f202c85e",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-08T20:06:21+00:00",
+      "date_label": "Dec 08, 2026"
+    },
+    {
+      "id": "7538cc8cd7e3",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-08T19:45:07+00:00",
+      "date_label": "Dec 08, 2026"
+    },
     {
       "id": "5a794977e42c",
       "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
@@ -52,20 +92,20 @@
       "date_label": "Dec 08, 2026"
     },
     {
-      "id": "3467c8ef0b54",
-      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "id": "ce34a5ed73c7",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-08T16:00:00+00:00",
       "date_label": "Dec 08, 2026"
     },
     {
-      "id": "ce34a5ed73c7",
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "id": "7142d3f05588",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-08T16:00:00+00:00",
@@ -222,16 +262,6 @@
       "date_label": "Dec 07, 2026"
     },
     {
-      "id": "42799baf7de6",
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-07T13:00:00+00:00",
-      "date_label": "Dec 07, 2026"
-    },
-    {
       "id": "0eef94f89e04",
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development…",
@@ -250,26 +280,6 @@
       "category": "Tools",
       "published_at": "2026-12-07T00:00:00+00:00",
       "date_label": "Dec 07, 2026"
-    },
-    {
-      "id": "2a85c7e34ed3",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-06T21:42:49+00:00",
-      "date_label": "Dec 06, 2026"
-    },
-    {
-      "id": "b6ed7718b1b9",
-      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-      "summary": "This was probably inevitable.",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-06T21:03:40+00:00",
-      "date_label": "Dec 06, 2026"
     },
     {
       "id": "4f74d0be6288",
@@ -320,16 +330,6 @@
       "category": "Tools",
       "published_at": "2026-12-04T00:00:00+00:00",
       "date_label": "Dec 04, 2026"
-    },
-    {
-      "id": "c86dc9c84cf7",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-12-03T15:55:32+00:00",
-      "date_label": "Dec 03, 2026"
     },
     {
       "id": "30c810b4a78b",
@@ -452,22 +452,22 @@
       "date_label": "Dec 02, 2026"
     },
     {
-      "id": "02aec8b53abe",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "OpenAI News",
-      "category": "ChatGPT",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "date_label": "Dec 02, 2026"
-    },
-    {
       "id": "b0b0d8a03e09",
       "title": "Momentic builds software tests that adapt as products change",
       "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "url": "https://openai.com/business/customer-stories/momentic",
       "source": "OpenAI News",
       "category": "OpenAI",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "date_label": "Dec 02, 2026"
+    },
+    {
+      "id": "02aec8b53abe",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
       "published_at": "2026-12-02T00:00:00+00:00",
       "date_label": "Dec 02, 2026"
     },
