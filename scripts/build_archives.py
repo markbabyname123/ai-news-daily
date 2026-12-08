@@ -10,7 +10,7 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-HOST = "ai-news-daily.daniel-c52.workers.dev"
+HOST = "ainewsdailyusa.com"
 ORIGIN = f"https://{HOST}"
 KEY_FILE = ROOT / "data" / "indexnow.key"
 
