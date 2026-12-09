@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:33:48.065929+00:00",
+  "updated_at": "2026-12-09T03:30:08.232833+00:00",
   "articles": [
     {
       "id": "b7aa5b4a163e",
@@ -122,20 +122,20 @@
       "date_label": "Dec 08, 2026"
     },
     {
-      "id": "7142d3f05588",
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "id": "ce34a5ed73c7",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-08T16:00:00+00:00",
       "date_label": "Dec 08, 2026"
     },
     {
-      "id": "ce34a5ed73c7",
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "id": "7142d3f05588",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-08T16:00:00+00:00",
@@ -173,7 +173,7 @@
     },
     {
       "id": "50454235b460",
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
       "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
       "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
       "source": "TechCrunch AI",
