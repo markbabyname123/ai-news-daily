@@ -2,6 +2,56 @@
   "date": "2026-12-09",
   "articles": [
     {
+      "id": "1d6d97387a99",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-09T15:25:26+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "9d71440dbde0",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former…",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-09T14:54:05+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "6a18944593d3",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-09T14:30:00+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "34ea868c5a2e",
+      "title": "Fraud prevention as a catalyst for growth",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process…",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-09T14:22:13+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "2711fa10022c",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-09T14:00:00+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
       "id": "3f211fa93f58",
       "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
       "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise…",

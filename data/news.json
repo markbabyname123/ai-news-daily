@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-09T13:53:54.966548+00:00",
+  "updated_at": "2026-12-09T15:53:54.449458+00:00",
   "articles": [
+    {
+      "id": "1d6d97387a99",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-09T15:25:26+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "9d71440dbde0",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former…",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-09T14:54:05+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "6a18944593d3",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-09T14:30:00+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "34ea868c5a2e",
+      "title": "Fraud prevention as a catalyst for growth",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process…",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-09T14:22:13+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "2711fa10022c",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-09T14:00:00+00:00",
+      "date_label": "Dec 09, 2026"
+    },
     {
       "id": "3f211fa93f58",
       "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
@@ -846,56 +896,6 @@
       "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe",
       "summary": "arXiv:2611.32884v2 Announce Type: replace Abstract: AI agents on long-horizon tasks tend to commit to an answer before they have enough evidence, a behaviour often called laziness. They commit after a few steps with most of their budget left. When they state their belief as a…",
       "url": "https://arxiv.org/abs/2611.32884",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "4f1f7a8b9c6c",
-      "title": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents",
-      "summary": "arXiv:2611.35691v2 Announce Type: replace Abstract: With recent advances in training data synthesis, multimodal deep search agents can integrate interleaved textual and visual evidence to guide subsequent searches and answer complex questions. Yet many questions in existing…",
-      "url": "https://arxiv.org/abs/2611.35691",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "875e0d7c85d4",
-      "title": "Scout: A Game-Based Framework and Measured Simulation Study for Teaching Token, Energy, and Water Awareness in AI-Assisted Programming",
-      "summary": "arXiv:2611.36822v2 Announce Type: replace Abstract: Programming is the leading use of general-purpose AI assistants and one of the most token-intensive, yet assistant interfaces conceal the tokens, energy, and water behind each request, and introductory courses do not teach this…",
-      "url": "https://arxiv.org/abs/2611.36822",
-      "source": " arXiv AI",
-      "category": "Startups",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "c4dd993d56ff",
-      "title": "MemTab: An Efficient Memory Chunking and Indexing Method Based on Position-Space Combinatorial Optimization",
-      "summary": "arXiv:2611.37442v2 Announce Type: replace Abstract: Chunking and indexing are fundamental to long-term memory management for LLM-based agents. However, existing chunking methods struggle to balance semantic completeness and computational efficiency, while prevailing indexing…",
-      "url": "https://arxiv.org/abs/2611.37442",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "7fc93527494e",
-      "title": "VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research",
-      "summary": "arXiv:2611.38363v2 Announce Type: replace Abstract: Autonomous LLM research agents now write code, run experiments, and draft reports end to end, yet post-hoc audits reveal widespread numerical and methodological defects missed by standard AI review. Artifact- existence checks…",
-      "url": "https://arxiv.org/abs/2611.38363",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "d8a4a8b1628f",
-      "title": "Plausible but Ungrounded: Etiology, Detection and Verification Limits of LLM Hallucination",
-      "summary": "arXiv:2611.39468v2 Announce Type: replace Abstract: Large language models (LLMs) write fluently on almost any topic and that fluency is what makes their mistakes dangerous. Hallucinated content reads as convincingly as correct content and users often cannot tell the difference.…",
-      "url": "https://arxiv.org/abs/2611.39468",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-09T05:00:00+00:00",
