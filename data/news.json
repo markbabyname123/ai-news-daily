@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-09T11:51:25.006859+00:00",
+  "updated_at": "2026-12-09T13:53:54.966548+00:00",
   "articles": [
+    {
+      "id": "3f211fa93f58",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise…",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "date_label": "Dec 09, 2026"
+    },
     {
       "id": "9400d80eceb9",
       "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
@@ -886,16 +896,6 @@
       "title": "Plausible but Ungrounded: Etiology, Detection and Verification Limits of LLM Hallucination",
       "summary": "arXiv:2611.39468v2 Announce Type: replace Abstract: Large language models (LLMs) write fluently on almost any topic and that fluency is what makes their mistakes dangerous. Hallucinated content reads as convincingly as correct content and users often cannot tell the difference.…",
       "url": "https://arxiv.org/abs/2611.39468",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "dc0233c9b8ad",
-      "title": "AGIBenchmark: Evaluating General-Purpose AI Agents in Dynamic Stateful Environments",
-      "summary": "arXiv:2611.40700v2 Announce Type: replace Abstract: Stateful AI agents must complete tasks despite revised information and uncertain operation outcomes. AGIBenchmark evaluates these capabilities on twenty-four original synthetic task families in eight scenario groups spanning…",
-      "url": "https://arxiv.org/abs/2611.40700",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-09T05:00:00+00:00",
