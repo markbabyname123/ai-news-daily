@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-09T19:17:26.520563+00:00",
+  "updated_at": "2026-12-09T21:19:30.277612+00:00",
   "articles": [
+    {
+      "id": "12f8a90463cd",
+      "title": "World Mechanics launches with $30 million to to peer inside the AI that powers robots",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-09T21:17:22+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "a4c5559d526e",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-09T20:53:13+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "0c95bfcf4aa2",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-09T20:04:30+00:00",
+      "date_label": "Dec 09, 2026"
+    },
     {
       "id": "28093f77227e",
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -12,9 +42,29 @@
       "date_label": "Dec 09, 2026"
     },
     {
+      "id": "0d72d815dfe4",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "summary": "Anthropic is also releasing a curated page of public artifacts.",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-09T19:00:00+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "9aaa3714ce73",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
       "id": "e4763cf45753",
       "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
       "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
       "source": "TechCrunch AI",
       "category": "Startups",
@@ -129,6 +179,16 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-09T12:00:00+00:00",
+      "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "d07834eb3d56",
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
+      "published_at": "2026-12-09T09:00:00+00:00",
       "date_label": "Dec 09, 2026"
     },
     {
@@ -836,66 +896,6 @@
       "title": "Constraint-Aware Synthetic Tabular Data Generation via Inter-Column Constraint Discovery with LLM Agents",
       "summary": "arXiv:2608.15109v2 Announce Type: replace Abstract: Generating structurally valid synthetic tabular data remains difficult: outputs with high statistical fidelity and downstream utility can still violate semantically meaningful domain constraints. We study the discovery and…",
       "url": "https://arxiv.org/abs/2608.15109",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "89d2e2a60b71",
-      "title": "STRIVE: Multi-Agent Structured Temporal Reasoning with Integrated Verification for Longitudinal Radiology Report Generation",
-      "summary": "arXiv:2608.24237v2 Announce Type: replace Abstract: Longitudinal radiology report generation (LRRG) requires identifying both current findings and their changes relative to a prior study. Existing methods jointly model diagnosis, attribute estimation, temporal comparison, and…",
-      "url": "https://arxiv.org/abs/2608.24237",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "8540b1229c5f",
-      "title": "Can Generative AI Automate Data Extraction for Meta-Analysis? A Case Study on Intercropping Research",
-      "summary": "arXiv:2609.35089v3 Announce Type: replace Abstract: Meta-analysis is the synthesis of information from multiple sources to arrive at an overarching conclusion. There is a large need for meta-analysis in agricultural research to synthesize what is known and analyze overarching…",
-      "url": "https://arxiv.org/abs/2609.35089",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "45a31fcfe6d3",
-      "title": "The Silent Failures in Agentic Data Science",
-      "summary": "arXiv:2610.14115v2 Announce Type: replace Abstract: Large language models have significantly lowered the barrier to writing code. Naturally, this has also led to the development of data science agents that promise to automate the design and execution of data science from task…",
-      "url": "https://arxiv.org/abs/2610.14115",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "0363b991dd55",
-      "title": "Actionable Meta-Requirements for AI Robustness Auditing",
-      "summary": "arXiv:2610.14356v2 Announce Type: replace Abstract: AI-enabled systems must remain dependable under changing conditions (e.g., input perturbations, distribution shifts, or changes in external dependencies). Robustness auditing therefore assesses whether available evidence…",
-      "url": "https://arxiv.org/abs/2610.14356",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "9f9467f75484",
-      "title": "ECHOES: Seeing Beyond the Current Image via Recursive History Compression and Privileged On-Policy Distillation",
-      "summary": "arXiv:2610.22408v2 Announce Type: replace Abstract: Long-horizon GUI agents rely on visual history to maintain task states, but retaining historical screenshots increases visual-token usage and inference costs, while textual summaries can discard critical state information,…",
-      "url": "https://arxiv.org/abs/2610.22408",
-      "source": " arXiv AI",
-      "category": "Policy",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "a7caf59272b3",
-      "title": "SPEM: Structure-Aware Procedural Memory for Efficient Skill Use in LLM Agents",
-      "summary": "arXiv:2610.26995v2 Announce Type: replace Abstract: LLM-based agents increasingly rely on reusable skills. However, scaling skill libraries makes efficient and accurate skill use difficult. Full skill loading incurs high token and runtime overhead. In contrast, flat semantic…",
-      "url": "https://arxiv.org/abs/2610.26995",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-09T05:00:00+00:00",
