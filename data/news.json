@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-09T23:20:09.324722+00:00",
+  "updated_at": "2026-12-10T01:54:25.441804+00:00",
   "articles": [
+    {
+      "id": "157522e8de9b",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-10T00:38:14+00:00",
+      "date_label": "Dec 10, 2026"
+    },
     {
       "id": "5bbdcb7ea144",
       "title": "Former product chief at X launches trust infrastructure startup called Foil",
@@ -193,7 +203,7 @@
     },
     {
       "id": "2711fa10022c",
-      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
       "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
       "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
       "source": "TechCrunch AI",
@@ -886,16 +896,6 @@
       "title": "AndroidReality: How Far Are Mobile Agents from the Real World?",
       "summary": "arXiv:2608.07775v2 Announce Type: replace Abstract: Mobile agents have achieved promising results on clean online benchmarks such as AndroidWorld, yet their performance often degrades sharply in real-world deployment due to environmental variations and imperfect interface…",
       "url": "https://arxiv.org/abs/2608.07775",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "be9f87a4a5d1",
-      "title": "Harmful Content Is Not Enough: Continuation Framing Moderates In-Context Emergent Misalignment",
-      "summary": "arXiv:2608.08212v3 Announce Type: replace Abstract: Showing a language model just a few examples of bad advice can trigger emergent misalignment (EM), causing it to give harmful or extreme answers to completely unrelated everyday questions. Standard few-shot prompts bundle two…",
-      "url": "https://arxiv.org/abs/2608.08212",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-09T05:00:00+00:00",
