@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-10T17:49:41.096565+00:00",
+  "updated_at": "2026-12-10T19:42:56.413762+00:00",
   "articles": [
+    {
+      "id": "413991a54afc",
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-10T19:15:09+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
+      "id": "11ef95ff670b",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-10T18:49:39+00:00",
+      "date_label": "Dec 10, 2026"
+    },
     {
       "id": "19da22fe1ca9",
       "title": "Instinct brings its AI agent to Google Messages with RCS support",
@@ -54,7 +74,7 @@
     {
       "id": "01eb3d304f43",
       "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
       "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
       "source": "TechCrunch AI",
       "category": "Startups",
@@ -876,26 +896,6 @@
       "title": "Spatially and Temporally Varying Biomechanical Priors for Longitudinal Registration of the Developing Brain",
       "summary": "arXiv:2612.15162v1 Announce Type: new Abstract: Alterations in cortical shape are a hallmark of many neurodevelopmental disorders, yet they remain difficult to detect because every brain folds differently. This means that ''normative'' development should be defined relative to…",
       "url": "https://arxiv.org/abs/2612.15162",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "dbfb1b11a8ec",
-      "title": "When Gates Block Context: Faint Visual Inputs in Multimodal Models",
-      "summary": "arXiv:2612.15170v1 Announce Type: new Abstract: Adding visual supervision reshapes the gradients of a gated language model, and we ask where. Shrinking one visual input toward zero raises its answer-loss gradient by up to twenty-three orders of magnitude, yet thirteen released…",
-      "url": "https://arxiv.org/abs/2612.15170",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "b2a732a6402b",
-      "title": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
-      "summary": "arXiv:2612.15218v1 Announce Type: new Abstract: Irregular Multivariate Time Series (IMTS) forecasting is critical yet challenging due to irregular missing patterns induced by extensive missing values. Such irregularity breaks the temporal uniformity of the manifold trajectory…",
-      "url": "https://arxiv.org/abs/2612.15218",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-10T05:00:00+00:00",

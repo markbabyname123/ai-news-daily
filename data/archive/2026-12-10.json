@@ -2,6 +2,26 @@
   "date": "2026-12-10",
   "articles": [
     {
+      "id": "413991a54afc",
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-10T19:15:09+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
+      "id": "11ef95ff670b",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-10T18:49:39+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
       "id": "19da22fe1ca9",
       "title": "Instinct brings its AI agent to Google Messages with RCS support",
       "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
