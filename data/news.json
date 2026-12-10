@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-10T19:42:56.413762+00:00",
+  "updated_at": "2026-12-10T21:32:45.932448+00:00",
   "articles": [
+    {
+      "id": "f556b4ec62ae",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-10T21:20:03+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
+      "id": "017c58d8b6d8",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "summary": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-10T21:14:59+00:00",
+      "date_label": "Dec 10, 2026"
+    },
     {
       "id": "413991a54afc",
       "title": "The Open Data Behind Nemotron Models",
@@ -102,6 +122,16 @@
       "date_label": "Dec 10, 2026"
     },
     {
+      "id": "262bf506e3e1",
+      "title": "Additional privacy information for Australian users",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
       "id": "83f53d7fcbd4",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "summary": "Open the original source for the full announcement, reporting and context.",
@@ -109,6 +139,16 @@
       "source": "Hugging Face Blog",
       "category": "Tools",
       "published_at": "2026-12-10T09:18:08+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
+      "id": "4009cd96dd72",
+      "title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-10T08:00:00+00:00",
       "date_label": "Dec 10, 2026"
     },
     {
@@ -858,46 +898,6 @@
       "url": "https://arxiv.org/abs/2612.15113",
       "source": " arXiv AI",
       "category": "Policy",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "7affcdebc048",
-      "title": "Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning",
-      "summary": "arXiv:2612.15129v1 Announce Type: new Abstract: Parallel paper generation (PPG) aims to automatically produce multiple exam papers that are distinct in content yet equivalent in assessment quality, a task increasingly important in smart education. Existing methods largely rely…",
-      "url": "https://arxiv.org/abs/2612.15129",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "79358c79d998",
-      "title": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
-      "summary": "arXiv:2612.15137v1 Announce Type: new Abstract: We introduce Atlas-Patent, a high-fidelity agentic search system that we developed and deployed to support complex, constraint-driven searches in patent practice. Here, fidelity goes beyond conventional retrieval precision: it…",
-      "url": "https://arxiv.org/abs/2612.15137",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "fb1931c3cdac",
-      "title": "Fairness in Cooperative Coevolution: Ownership, Order, and Share",
-      "summary": "arXiv:2612.15159v1 Announce Type: new Abstract: Many complex optimization problems decompose into coupled subproblems, and cooperative coevolution (CC) exploits this structure through decomposition and resource allocation. Contribution-based CC favors subproblems with high…",
-      "url": "https://arxiv.org/abs/2612.15159",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "c1e2e436780e",
-      "title": "Spatially and Temporally Varying Biomechanical Priors for Longitudinal Registration of the Developing Brain",
-      "summary": "arXiv:2612.15162v1 Announce Type: new Abstract: Alterations in cortical shape are a hallmark of many neurodevelopmental disorders, yet they remain difficult to detect because every brain folds differently. This means that ''normative'' development should be defined relative to…",
-      "url": "https://arxiv.org/abs/2612.15162",
-      "source": " arXiv AI",
-      "category": "Research",
       "published_at": "2026-12-10T05:00:00+00:00",
       "date_label": "Dec 10, 2026"
     }
