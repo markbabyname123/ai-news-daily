@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-10T01:54:25.441804+00:00",
+  "updated_at": "2026-12-10T03:53:05.049955+00:00",
   "articles": [
+    {
+      "id": "aca9324069f9",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-10T02:00:00+00:00",
+      "date_label": "Dec 10, 2026"
+    },
     {
       "id": "157522e8de9b",
       "title": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -886,16 +896,6 @@
       "title": "Deferred Exposure of Future Trajectories for Verifiable Reasoning in Autonomous Driving VLMs",
       "summary": "arXiv:2608.01755v3 Announce Type: replace Abstract: Recent Vision-Language-Action (VLA) models for autonomous driving (AD) increasingly utilize chain-of-thought (CoT) supervision to enhance the reasoning capabilities of their Vision-Language Model (VLM) components, yet existing…",
       "url": "https://arxiv.org/abs/2608.01755",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-09T05:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "3923a9d1361f",
-      "title": "AndroidReality: How Far Are Mobile Agents from the Real World?",
-      "summary": "arXiv:2608.07775v2 Announce Type: replace Abstract: Mobile agents have achieved promising results on clean online benchmarks such as AndroidWorld, yet their performance often degrades sharply in real-world deployment due to environmental variations and imperfect interface…",
-      "url": "https://arxiv.org/abs/2608.07775",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-09T05:00:00+00:00",
