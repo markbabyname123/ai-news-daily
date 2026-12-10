@@ -1130,6 +1130,16 @@
       "category": "Research",
       "published_at": "2026-12-09T05:00:00+00:00",
       "date_label": "Dec 09, 2026"
+    },
+    {
+      "id": "39b148bd8d8c",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "date_label": "Dec 09, 2026"
     }
   ]
 }
