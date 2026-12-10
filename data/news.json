@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-10T08:10:57.307772+00:00",
+  "updated_at": "2026-12-10T10:16:21.370142+00:00",
   "articles": [
+    {
+      "id": "83f53d7fcbd4",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-10T09:18:08+00:00",
+      "date_label": "Dec 10, 2026"
+    },
     {
       "id": "aca9324069f9",
       "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
@@ -469,16 +479,6 @@
       "source": "OpenAI News",
       "category": "Policy",
       "published_at": "2026-12-03T08:00:00+00:00",
-      "date_label": "Dec 03, 2026"
-    },
-    {
-      "id": "cbe7fe7c43bf",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-12-03T05:01:31+00:00",
       "date_label": "Dec 03, 2026"
     },
     {

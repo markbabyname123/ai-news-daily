@@ -2,6 +2,16 @@
   "date": "2026-12-10",
   "articles": [
     {
+      "id": "83f53d7fcbd4",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-10T09:18:08+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
       "id": "aca9324069f9",
       "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
       "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
