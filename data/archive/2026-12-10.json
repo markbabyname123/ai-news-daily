@@ -2,6 +2,16 @@
   "date": "2026-12-10",
   "articles": [
     {
+      "id": "af138dc56738",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
       "id": "83f53d7fcbd4",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "summary": "Open the original source for the full announcement, reporting and context.",

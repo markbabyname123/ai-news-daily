@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-10T11:58:18.851774+00:00",
+  "updated_at": "2026-12-10T14:01:09.256225+00:00",
   "articles": [
+    {
+      "id": "af138dc56738",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "date_label": "Dec 10, 2026"
+    },
     {
       "id": "83f53d7fcbd4",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -888,16 +898,6 @@
       "url": "https://arxiv.org/abs/2612.15301",
       "source": " arXiv AI",
       "category": "OpenAI",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "5083cfdffdde",
-      "title": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
-      "summary": "arXiv:2612.15307v1 Announce Type: new Abstract: Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state.…",
-      "url": "https://arxiv.org/abs/2612.15307",
-      "source": " arXiv AI",
-      "category": "Research",
       "published_at": "2026-12-10T05:00:00+00:00",
       "date_label": "Dec 10, 2026"
     }
