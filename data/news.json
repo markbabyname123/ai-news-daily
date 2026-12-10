@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-10T14:01:09.256225+00:00",
+  "updated_at": "2026-12-10T15:57:23.633743+00:00",
   "articles": [
+    {
+      "id": "047c12a4b764",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-10T15:20:13+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
+      "id": "33270ab39ee3",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-10T15:05:52+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
+      "id": "41662e5aecd5",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
+      "id": "01eb3d304f43",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-10T14:58:02+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
+      "id": "cf030aa2cfc2",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "date_label": "Dec 10, 2026"
+    },
     {
       "id": "af138dc56738",
       "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
@@ -848,56 +898,6 @@
       "url": "https://arxiv.org/abs/2612.15230",
       "source": " arXiv AI",
       "category": "Research",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "d883aa7488bd",
-      "title": "CCVABench: Evaluating Virtual Agents in Telecom Contact Centers under Standard Operating Procedures",
-      "summary": "arXiv:2612.15236v1 Announce Type: new Abstract: Contact centers play a role in connecting organizations with their customers and the introduction of LLM-driven Virtual Agents offers substantial commercial potential. However, customer service is fundamentally a complex…",
-      "url": "https://arxiv.org/abs/2612.15236",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "36aeffaa721e",
-      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
-      "summary": "arXiv:2612.15249v1 Announce Type: new Abstract: Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A…",
-      "url": "https://arxiv.org/abs/2612.15249",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "2e250c16f898",
-      "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
-      "summary": "arXiv:2612.15271v1 Announce Type: new Abstract: An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing…",
-      "url": "https://arxiv.org/abs/2612.15271",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "9632e13aaae9",
-      "title": "Each Base Learner Should Have Unique Features: Interpretable Stacked Generalization in Audio-based Developmental Health Screening",
-      "summary": "arXiv:2612.15285v1 Announce Type: new Abstract: Learning and communication disorders affect approximately 5% and 8-9% of children worldwide, respectively, yet many remain unidentified due to limited access to developmental and allied health specialists. In the Philippines, 61%…",
-      "url": "https://arxiv.org/abs/2612.15285",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "e3855252f9b9",
-      "title": "Shared roots, national divides: Mapping the commercial data supply network for large language models",
-      "summary": "arXiv:2612.15301v1 Announce Type: new Abstract: The structure of data supply chains for large language model (LLM) developers has not been analysed, limiting our understanding of critical dependencies in LLM supply chains. We reconstructed the commercial supply network from…",
-      "url": "https://arxiv.org/abs/2612.15301",
-      "source": " arXiv AI",
-      "category": "OpenAI",
       "published_at": "2026-12-10T05:00:00+00:00",
       "date_label": "Dec 10, 2026"
     }
