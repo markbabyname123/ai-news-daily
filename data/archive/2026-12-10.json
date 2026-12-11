@@ -1060,6 +1060,36 @@
       "category": "Startups",
       "published_at": "2026-12-10T00:38:14+00:00",
       "date_label": "Dec 10, 2026"
+    },
+    {
+      "id": "cfa192dac0f2",
+      "title": "Phonon TTS now speaks 15 languages",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
+      "id": "e139230d88f7",
+      "title": "Accelerating Color’s beta development with open models",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "date_label": "Dec 10, 2026"
+    },
+    {
+      "id": "361e2de483d0",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "date_label": "Dec 10, 2026"
     }
   ]
 }
