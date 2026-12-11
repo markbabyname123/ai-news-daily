@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-11T17:45:49.661546+00:00",
+  "updated_at": "2026-12-11T19:39:43.573589+00:00",
   "articles": [
+    {
+      "id": "eaf0444475a5",
+      "title": "Why dim software factories are the way forward",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s…",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-11T18:23:07+00:00",
+      "date_label": "Dec 11, 2026"
+    },
     {
       "id": "b827c50a7456",
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
@@ -888,16 +898,6 @@
       "url": "https://arxiv.org/abs/2612.17241",
       "source": " arXiv AI",
       "category": "Policy",
-      "published_at": "2026-12-11T05:00:00+00:00",
-      "date_label": "Dec 11, 2026"
-    },
-    {
-      "id": "f7971f82f33a",
-      "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
-      "summary": "arXiv:2612.17253v1 Announce Type: new Abstract: This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders:…",
-      "url": "https://arxiv.org/abs/2612.17253",
-      "source": " arXiv AI",
-      "category": "Research",
       "published_at": "2026-12-11T05:00:00+00:00",
       "date_label": "Dec 11, 2026"
     }
