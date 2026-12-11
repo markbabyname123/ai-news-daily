@@ -2,6 +2,26 @@
   "date": "2026-12-11",
   "articles": [
     {
+      "id": "a2eb26cd40fb",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-11T20:57:05+00:00",
+      "date_label": "Dec 11, 2026"
+    },
+    {
+      "id": "c530ccf18939",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "date_label": "Dec 11, 2026"
+    },
+    {
       "id": "eaf0444475a5",
       "title": "Why dim software factories are the way forward",
       "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s…",

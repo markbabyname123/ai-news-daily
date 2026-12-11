@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-11T19:39:43.573589+00:00",
+  "updated_at": "2026-12-11T21:23:16.413197+00:00",
   "articles": [
+    {
+      "id": "a2eb26cd40fb",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-11T20:57:05+00:00",
+      "date_label": "Dec 11, 2026"
+    },
+    {
+      "id": "c530ccf18939",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "date_label": "Dec 11, 2026"
+    },
     {
       "id": "eaf0444475a5",
       "title": "Why dim software factories are the way forward",
@@ -878,26 +898,6 @@
       "url": "https://arxiv.org/abs/2612.17231",
       "source": " arXiv AI",
       "category": "Research",
-      "published_at": "2026-12-11T05:00:00+00:00",
-      "date_label": "Dec 11, 2026"
-    },
-    {
-      "id": "78b92c8876ea",
-      "title": "Finite Characterizability of $\\mathcal{E\\mkern-2mu L}$ and $\\mathcal{E\\mkern-2mu LI}$ Ontologies",
-      "summary": "arXiv:2612.17234v1 Announce Type: new Abstract: We study finite characterizations of ontologies formulated in the description logics $\\mathcal{E\\mkern-2mu L}$ and $\\mathcal{E\\mkern-2mu LI}$ in terms of positive and negative examples. We consider examples in the form of finite…",
-      "url": "https://arxiv.org/abs/2612.17234",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-11T05:00:00+00:00",
-      "date_label": "Dec 11, 2026"
-    },
-    {
-      "id": "ab773f91ed74",
-      "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
-      "summary": "arXiv:2612.17241v1 Announce Type: new Abstract: We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate…",
-      "url": "https://arxiv.org/abs/2612.17241",
-      "source": " arXiv AI",
-      "category": "Policy",
       "published_at": "2026-12-11T05:00:00+00:00",
       "date_label": "Dec 11, 2026"
     }
