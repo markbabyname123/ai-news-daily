@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-11T15:49:01.618607+00:00",
+  "updated_at": "2026-12-11T17:45:49.661546+00:00",
   "articles": [
+    {
+      "id": "b827c50a7456",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-11T16:10:27+00:00",
+      "date_label": "Dec 11, 2026"
+    },
+    {
+      "id": "3ba506ed22e3",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-11T16:05:06+00:00",
+      "date_label": "Dec 11, 2026"
+    },
+    {
+      "id": "e35f5455754c",
+      "title": "Jensen Huang had another bad day in Congress",
+      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-11T15:59:27+00:00",
+      "date_label": "Dec 11, 2026"
+    },
     {
       "id": "614cdcfa2c6d",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
@@ -866,36 +896,6 @@
       "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
       "summary": "arXiv:2612.17253v1 Announce Type: new Abstract: This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders:…",
       "url": "https://arxiv.org/abs/2612.17253",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-11T05:00:00+00:00",
-      "date_label": "Dec 11, 2026"
-    },
-    {
-      "id": "91b526037dd3",
-      "title": "Intervened partial replay for multi-turn agent trajectory repair",
-      "summary": "arXiv:2612.17271v1 Announce Type: new Abstract: The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a…",
-      "url": "https://arxiv.org/abs/2612.17271",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-11T05:00:00+00:00",
-      "date_label": "Dec 11, 2026"
-    },
-    {
-      "id": "3fc07262b196",
-      "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
-      "summary": "arXiv:2612.17306v1 Announce Type: new Abstract: AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the legitimacy of…",
-      "url": "https://arxiv.org/abs/2612.17306",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-11T05:00:00+00:00",
-      "date_label": "Dec 11, 2026"
-    },
-    {
-      "id": "4b37de1e74d3",
-      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-      "summary": "arXiv:2612.17333v1 Announce Type: new Abstract: AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings…",
-      "url": "https://arxiv.org/abs/2612.17333",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-11T05:00:00+00:00",
