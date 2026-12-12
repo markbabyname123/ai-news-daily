@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 HOST = "ainewsdailyusa.com"
 ORIGIN = f"https://{HOST}"
+THIN_MIN = 8  # archive days with fewer stories are noindexed and left out of the sitemap
 KEY_FILE = ROOT / "data" / "indexnow.key"
 
 def esc(s):
@@ -27,7 +28,7 @@ def write_page(path: Path, html: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(html if html.endswith("\n") else html + "\n", encoding="utf-8")
 
-def shell(title, desc, path, body):
+def shell(title, desc, path, body, robots="index,follow"):
     canon = ORIGIN + path
     header = """<header class="site-header">
   <a class="brand" href="/" aria-label="AI News Daily home"><span class="brand-mark">AI</span><span>AI News <b>Daily</b></span></a>
@@ -43,7 +44,7 @@ def shell(title, desc, path, body):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(desc)}">
-  <meta name="robots" content="index,follow">
+  <meta name="robots" content="{robots}">
   <link rel="canonical" href="{esc(canon)}">
   <meta property="og:title" content="{esc(title)}">
   <meta property="og:description" content="{esc(desc)}">
@@ -101,7 +102,8 @@ def main():
     lis = []
     for d in sorted(by, reverse=True):
         lis.append(f'<li><a href="/archive/{d}/">{esc(fmt_long(d))}</a> — {len(by[d])} stor{"ies" if len(by[d]) != 1 else "y"}</li>')
-        urls.append(f"/archive/{d}/")
+        if len(by[d]) >= THIN_MIN:
+            urls.append(f"/archive/{d}/")
     body = (
         '<section class="section"><div class="section-heading"><div><div class="eyebrow">PAST EDITIONS</div>'
         "<h1>Daily archive</h1></div></div>"
@@ -134,7 +136,8 @@ def main():
         write_page(ROOT / f"archive/{d}/index.html", shell(
             f"AI news for {fmt_long(d)} · AI News Daily",
             f"Source-linked AI news items collected for {fmt_long(d)}.",
-            f"/archive/{d}/", body))
+            f"/archive/{d}/", body,
+            robots="index,follow" if len(recs) >= THIN_MIN else "noindex,follow"))
     # robots + sitemap
     (ROOT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n", encoding="utf-8"
@@ -149,8 +152,17 @@ def main():
                 blog_urls.append(f"/blog/{d.name}/")
     urls[1:1] = blog_urls
     lastmod = datetime.utcnow().strftime("%Y-%m-%d")
+    def lm(u):
+        m = re.fullmatch(r"/archive/(\d{4}-\d{2}-\d{2})/", u)
+        if m:
+            return m.group(1)
+        if u.startswith("/blog/") and u != "/blog/":
+            f = ROOT / u.strip("/") / "index.html"
+            mm = re.search(r'"dateModified":"(\d{4}-\d{2}-\d{2})"', f.read_text(encoding="utf-8")) if f.exists() else None
+            return mm.group(1) if mm else lastmod
+        return lastmod
     entries = "\n".join(
-        f"<url><loc>{ORIGIN}{u}</loc><lastmod>{lastmod}</lastmod></url>" for u in urls
+        f"<url><loc>{ORIGIN}{u}</loc><lastmod>{lm(u)}</lastmod></url>" for u in urls
     )
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -164,6 +176,32 @@ def main():
             (ROOT / f"{key}.txt").write_text(key + "\n", encoding="utf-8")
             (ROOT / "static").mkdir(exist_ok=True)
             (ROOT / "static" / f"{key}.txt").write_text(key + "\n", encoding="utf-8")
+    # homepage: server-render the latest stories so crawlers see real content (app.js still takes over for search/filter)
+    idx0 = ROOT / "index.html"
+    if idx0.exists() and articles:
+        h = idx0.read_text(encoding="utf-8")
+        cards = []
+        for it in articles[:30]:
+            cards.append(
+                '<article class="news-card">'
+                f'<div class="card-top"><span class="tag">{esc(it.get("category") or "AI News")}</span>'
+                f'<time class="date">{esc(it.get("date_label") or "Recent")}</time></div>'
+                f'<h3>{esc(it.get("title"))}</h3>'
+                f'<p>{esc(it.get("summary") or "Read the original source for details and context.")}</p>'
+                f'<div class="card-bottom"><span>{esc(it.get("source") or "Original source")}</span>'
+                f'<a href="{esc(it.get("url"))}" target="_blank" rel="noopener noreferrer">Read source ↗</a></div></article>'
+            )
+        blk = "<!--NEWS-START-->" + "".join(cards) + "<!--NEWS-END-->"
+        h2 = re.sub(r"<!--NEWS-START-->.*?<!--NEWS-END-->", lambda m: blk, h, flags=re.S)
+        upd = news.get("updated_at") if news_path.exists() else None
+        if upd:
+            try:
+                ds = datetime.fromisoformat(upd.replace("Z", "+00:00")).strftime("%b %-d, %Y")
+                h2 = re.sub(r'(<div class="updated" id="updated">).*?(</div>)', lambda m: m.group(1) + "Last updated " + ds + m.group(2), h2, count=1, flags=re.S)
+            except Exception:
+                pass
+        if h2 != h:
+            idx0.write_text(h2, encoding="utf-8")
     # homepage archive nav
     idx = ROOT / "index.html"
     if idx.exists():
