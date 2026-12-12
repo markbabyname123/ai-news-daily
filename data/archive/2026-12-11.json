@@ -970,6 +970,36 @@
       "category": "Startups",
       "published_at": "2026-12-11T00:55:42+00:00",
       "date_label": "Dec 11, 2026"
+    },
+    {
+      "id": "e81222d19300",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "date_label": "Dec 11, 2026"
+    },
+    {
+      "id": "3b891474f1ec",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "date_label": "Dec 11, 2026"
+    },
+    {
+      "id": "5232e4b68b58",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "date_label": "Dec 11, 2026"
     }
   ]
 }
