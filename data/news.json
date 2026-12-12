@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:34:25.572175+00:00",
+  "updated_at": "2026-12-12T13:32:25.823459+00:00",
   "articles": [
     {
       "id": "6913132630c2",
@@ -719,16 +719,6 @@
       "source": "MIT Technology Review AI",
       "category": "Research",
       "published_at": "2026-12-01T15:00:00+00:00",
-      "date_label": "Dec 01, 2026"
-    },
-    {
-      "id": "7796d838d191",
-      "title": "Securing the enterprise with AI detection and response",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which…",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published_at": "2026-12-01T13:00:00+00:00",
       "date_label": "Dec 01, 2026"
     }
   ]
