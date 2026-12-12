@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head><script>/*domain-move*/if(/\.workers\.dev$/.test(location.hostname))location.replace("https://ainewsdailyusa.com"+location.pathname+location.search+location.hash)</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI coding agents in December 2026: the leaderboard is a tie, so look at limits and trust | AI News Daily</title>
+  <meta name="description" content="Copilot Fusion, Antigravity CLI and Claude Code sit within 1.6 points on the Artificial Analysis Coding Agent Index. What separates AI coding agents in December 2026: cost per task, usage limits, and how far developers trust the output.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://ainewsdailyusa.com/blog/ai-coding-agents-december-2026-leaderboard-tie/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI News Daily">
+  <meta property="og:title" content="AI coding agents in December 2026: the leaderboard is a tie, so look at limits and trust">
+  <meta property="og:description" content="Three coding agents within 1.6 points on the Artificial Analysis index. Cost, usage limits and developer trust decide the pick, with data from GitHub, Stack Overflow and METR.">
+  <meta property="og:url" content="https://ainewsdailyusa.com/blog/ai-coding-agents-december-2026-leaderboard-tie/">
+  <meta property="article:published_time" content="2026-12-12">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI coding agents in December 2026: the leaderboard is a tie, so look at limits and trust">
+  <meta name="twitter:description" content="Three coding agents within 1.6 points on the Artificial Analysis index. Cost, usage limits and developer trust decide the pick, with data from GitHub, Stack Overflow and METR.">
+  <meta name="theme-color" content="#101827">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Article","headline":"AI coding agents in December 2026: the leaderboard is a tie, so look at limits and trust","description":"Copilot Fusion, Antigravity CLI and Claude Code sit within 1.6 points on the Artificial Analysis Coding Agent Index. What separates AI coding agents in December 2026: cost per task, usage limits, and how far developers trust the output.","datePublished":"2026-12-12","dateModified":"2026-12-12","mainEntityOfPage":{"@type":"WebPage","@id":"https://ainewsdailyusa.com/blog/ai-coding-agents-december-2026-leaderboard-tie/"},"author":{"@type":"Organization","name":"AI News Daily","url":"https://ainewsdailyusa.com/"},"publisher":{"@type":"Organization","name":"AI News Daily","url":"https://ainewsdailyusa.com/","logo":{"@type":"ImageObject","url":"https://ainewsdailyusa.com/assets/favicon.svg"}},"about":["AI coding agents","Claude Code","GitHub Copilot Fusion","OpenAI Codex","Grok Build"],"citation":["https://artificialanalysis.ai/agents/coding-agents","https://benchlm.ai/benchmarks/aacodingagents","https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/","https://survey.stackoverflow.co/2026/ai/data/ai-code-agent","https://survey.stackoverflow.co/2026/ai/data/ai-trust","https://metr.org/blog/2026-02-24-uplift-update/","https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"]}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N5K8QBKHQ1"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-N5K8QBKHQ1');</script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="/" aria-label="AI News Daily home"><span class="brand-mark">AI</span><span>AI News <b>Daily</b></span></a>
+  <nav><a href="/#latest">Latest News</a><a href="/archive/">Archive</a><a href="/blog/">Blog</a><a href="/#topics">Topics</a><a href="/#about">About</a></nav>
+</header>
+<main>
+<article class="post">
+  <p class="post-kicker"><a href="/blog/">Blog</a> · Analysis</p>
+  <h1>AI coding agents in December 2026: the leaderboard is a tie, so look at limits and trust</h1>
+  <p class="post-meta">By AI News Daily · <time datetime="2026-12-12">Dec 12, 2026</time> · 5 min read</p>
+<p>Open the Artificial Analysis Coding Agent Index this week and you get a photo finish. In the table as <a href="https://benchlm.ai/benchmarks/aacodingagents">mirrored by BenchLM</a>, GitHub Copilot's Fusion Max leads at 60.1, Google's Antigravity CLI running Gemini 4 Neon follows at 58.6, and Claude Code with Claude Fable 5.2 is at 58.5. The index averages three benchmarks of 132, 66 and 124 tasks. A 1.6-point spread across that many tasks is not something to build a purchasing decision on, and BenchLM itself warns that scores at the top are clustering.</p>
+
+<p>So what separates the tools once the score stops mattering? Three things, in the order a team tends to meet them: what a task costs, when you hit the limit, and whether you can trust what comes back.</p>
+
+<h2>Cost is a routing problem now</h2>
+
+<p>GitHub says Fusion Max costs about a third as much per task as Claude Code running Opus 5.5 at max effort, and on Terminal-Bench 4.1 it reports a 71.2% resolution rate at 88% less cost than Fable 5.2. That comes from <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">GitHub's own post</a>, so read it as a vendor claim, even though the ranking it cites is Artificial Analysis's.</p>
+
+<p>The mechanism is the useful part. Fusion picks a model and an effort level for every turn, since most calls in an hour-long task are routine. GitHub's engineers also admit that switching models mid-session wrecks the prompt cache. Early telemetry showed only about one in ten turns starting with a full cache hit, against nearly nine in ten when a single model ran alone. Their fix was to let one root model own the conversation and keep switches rare. Fusion Max's cache hit rate on the index was 95%. We went through why cache reads dominate agent bills in our <a href="/blog/ai-api-pricing-december-2026-what-tasks-really-cost/">API pricing breakdown</a>; this is the same lesson from the tooling side.</p>
+
+<h2>The limit you hit mid-task</h2>
+
+<p>Entry prices have converged. Claude Pro is $20 a month billed monthly, with Max at $100 and Ultra at $200. GitHub Copilot Pro is $10, Pro+ is $39 and Max is $100. What differs is how each one lets you run dry.</p>
+
+<p>Anthropic's pricing page describes Pro only as "More usage than Free, every 5 hours and every week," and Max as five times that, without ever putting a number on Pro. OpenAI's Codex page is blunter and lists a range of 5 to 45 messages for GPT-6 Astra on Plus, with weekly limits possibly applying on top. Copilot meters in dollars instead, with $15 of monthly credits on Pro and $70 on Pro+. Cursor, which SpaceX <a href="https://grok.com/news/cursor-is-now-grok-build">renamed Grok Build</a> on November 30, bills third-party models separately on its higher plans, according to Goatfied's plan comparison.</p>
+
+<p>A range of 5 to 45 is a wide hedge, but it is at least a number. Anyone running an agent through a long refactor will hit a cap in the middle of a task, and the middle of a task is the worst place to find out where the cap is.</p>
+
+<h2>Trust has not kept up with adoption</h2>
+
+<p>Stack Overflow's 2026 developer survey says <a href="https://survey.stackoverflow.co/2026/ai/data/ai-code-agent">65.5% of 12,255 respondents</a> used Claude Code in the past year, 58.7% used Copilot, 29.5% used Codex and 25.5% used Cursor. People are using these tools. On trust, <a href="https://survey.stackoverflow.co/2026/ai/data/ai-trust">the same survey</a> found 48.0% of 14,304 respondents trust AI output when they can easily verify it, and only 6.6% trust it for important work decisions.</p>
+
+<p>The productivity evidence is thinner than anyone likes to admit. METR's 2025 study found experienced open-source developers took 19% longer with AI tools. When METR tried to repeat it, it <a href="https://metr.org/blog/2026-02-24-uplift-update/">said</a> the new data was unreliable, because developers kept declining to work without AI, and 30% to 50% told the researchers they were holding back tasks they didn't want to do unassisted. The point estimates favored AI, with tasks taking 18% and 4% less time for the two groups, but both intervals include no change at all. METR described the data as only very weak evidence of how big the speedup is. The control group no longer wants to be a control group.</p>
+
+<h2>Where the time actually goes</h2>
+
+<p>The sharpest comment on this came from a startup raising money. Conduct, founded by three former Palantir executives, raised $100 million at a $1.35 billion valuation this week to help large companies work out what has to change in their software before any code gets written. Its CEO, Jan Philipp Haas, told <a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/">TechCrunch</a>: "Coding is only a small fraction. Call it 10 to 20% of the work and the time that it takes to make changes to software."</p>
+
+<p>That framing fits what the survey says about trust. If a model writes the diff in minutes and a person spends the afternoon working out whether it is safe, the afternoon is the product. A tie at the top of the leaderboard makes that easier to see. Pick the tool on price and on how its limits fit your working day, then spend the effort you saved on tests and review.</p>
+
+<p>The index measures how well an agent writes code. Your bottleneck is how fast a person can tell whether it's right. For the model side of the same story, our look at <a href="/blog/gpt-6-3-astra-reviewers-still-not-switching/">GPT-6.3 Astra and Claude Fable 5.2</a> covers why the reviewers who tried both kept the one they could leave running overnight.</p>
+
+  <section class="post-sources">
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://artificialanalysis.ai/agents/coding-agents" rel="noopener">Artificial Analysis: Coding Agent Index and methodology</a></li>
+      <li><a href="https://benchlm.ai/benchmarks/aacodingagents" rel="noopener">BenchLM: Artificial Analysis Coding Agents leaderboard mirror (captured Dec 12, 2026)</a></li>
+      <li><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" rel="noopener">The GitHub Blog: Copilot Fusion, #1 among coding agents, at one-third the cost (Dec 7, 2026)</a></li>
+      <li><a href="https://claude.com/pricing" rel="noopener">Anthropic: Claude plans and pricing</a></li>
+      <li><a href="https://chatgpt.com/codex/pricing/" rel="noopener">OpenAI: Codex pricing and usage limits</a></li>
+      <li><a href="https://github.com/features/copilot/plans" rel="noopener">GitHub: Copilot plans</a></li>
+      <li><a href="https://survey.stackoverflow.co/2026/ai/data/ai-code-agent" rel="noopener">Stack Overflow Developer Survey 2026: AI coding agents</a></li>
+      <li><a href="https://survey.stackoverflow.co/2026/ai/data/ai-trust" rel="noopener">Stack Overflow Developer Survey 2026: Trust in AI tools</a></li>
+      <li><a href="https://metr.org/blog/2026-02-24-uplift-update/" rel="noopener">METR: We are changing our developer productivity experiment design (Feb 24, 2026)</a></li>
+      <li><a href="https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/" rel="noopener">TechCrunch: Palantir alums hit $1.35B valuation betting on what AI coding tools miss (Dec 10, 2026)</a></li>
+      <li><a href="https://grok.com/news/cursor-is-now-grok-build" rel="noopener">Grok: Cursor is now Grok Build (Nov 30, 2026)</a></li>
+      <li><a href="https://goatfied.com/blog/ai-coding-tools-pricing-compared" rel="noopener">Goatfied: AI coding tools pricing compared (Dec 9, 2026)</a></li>
+    </ul>
+  </section>
+  <section class="post-related">
+    <h2>More from the blog</h2>
+    <ul>
+      <li><a href="/blog/nscale-anthropic-data-center-pause-nvidia-10q/">Nscale paused Anthropic's West Virginia data center. Nvidia's 10-Q shows who is holding the risk.</a></li>
+      <li><a href="/blog/ai-api-pricing-december-2026-what-tasks-really-cost/">Same $8 and $40 price card, a 4x gap on the bill: what AI APIs really cost in December 2026</a></li>
+      <li><a href="/blog/gpt-6-3-astra-reviewers-still-not-switching/">GPT-6.3 Astra fixed what users hated about 6.2. Reviewers still aren't switching back.</a></li>
+    </ul>
+  </section>
+  <p class="post-back"><a href="/blog/">← All blog posts</a> · <a href="/#latest">Latest AI news</a></p>
+</article>
+</main>
+<footer><a class="brand" href="/"><span class="brand-mark">AI</span><span>AI News <b>Daily</b></span></a><span>© 2026 AI News Daily. All rights reserved.</span><span>Original analysis with links to primary sources.</span></footer>
+</body>
+</html>

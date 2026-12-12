@@ -28,3 +28,16 @@
 .home-blog p{color:var(--muted);font-size:14px;line-height:1.65;margin:0;max-width:680px}
 .home-blog .outline-button{margin-top:0}
 @media(max-width:760px){.post{padding:38px 0 30px}.post p{font-size:16px}.home-blog{display:block;padding:22px}.home-blog .outline-button{margin-top:14px}}
+
+.post-table{width:100%;border-collapse:collapse;margin:0 0 24px;font-size:14px}
+.post-table th,.post-table td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}
+.post-table th{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#8a93a2}
+.post-table td{color:#2b3342}
+.post-related{margin-top:34px}
+.post-related h2{font-size:16px;margin:0 0 10px;letter-spacing:0}
+.post-related ul{margin:0;padding-left:20px}
+.post-related li{font-size:15px;line-height:1.6;margin:6px 0}
+.home-blog-more{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px}
+.home-blog-more a{font-size:14px;color:var(--blue);text-decoration:none;font-weight:600}
+.home-blog-more a:hover{text-decoration:underline}
+@media(max-width:760px){.post-table{font-size:13px}.post-table th,.post-table td{padding:8px 6px}}
