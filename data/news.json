@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-12T17:18:59.843941+00:00",
+  "updated_at": "2026-12-12T19:27:16.374892+00:00",
   "articles": [
+    {
+      "id": "fc7346e1d133",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "date_label": "Dec 12, 2026"
+    },
+    {
+      "id": "213784622328",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-12T17:27:55+00:00",
+      "date_label": "Dec 12, 2026"
+    },
     {
       "id": "6913132630c2",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -329,26 +349,6 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-09T22:26:39+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "f2944333fc3d",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-09T22:19:32+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "f077a696d164",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-09T21:48:56+00:00",
       "date_label": "Dec 09, 2026"
     },
     {
