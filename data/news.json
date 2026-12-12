@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:17:40.330675+00:00",
+  "updated_at": "2026-12-12T17:18:59.843941+00:00",
   "articles": [
     {
       "id": "6913132630c2",
@@ -700,16 +700,6 @@
       "category": "Tools",
       "published_at": "2026-12-02T00:00:00+00:00",
       "date_label": "Dec 02, 2026"
-    },
-    {
-      "id": "0578a492dd71",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-12-01T16:30:00+00:00",
-      "date_label": "Dec 01, 2026"
     }
   ]
 }
