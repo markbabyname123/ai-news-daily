@@ -31,7 +31,7 @@ def shell(title, desc, path, body):
     canon = ORIGIN + path
     header = """<header class="site-header">
   <a class="brand" href="/" aria-label="AI News Daily home"><span class="brand-mark">AI</span><span>AI News <b>Daily</b></span></a>
-  <nav><a href="/#latest">Latest News</a><a href="/archive/">Archive</a><a href="/#topics">Topics</a><a href="/#about">About</a></nav>
+  <nav><a href="/#latest">Latest News</a><a href="/archive/">Archive</a><a href="/blog/">Blog</a><a href="/#topics">Topics</a><a href="/#about">About</a></nav>
 </header>
 """
     footer = """<footer><a class="brand" href="/"><span class="brand-mark">AI</span><span>AI News <b>Daily</b></span></a><span>News summaries link to original sources.</span></footer>
@@ -139,6 +139,15 @@ def main():
     (ROOT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\nSitemap: {ORIGIN}/sitemap.xml\n", encoding="utf-8"
     )
+    # Static blog pages (/blog/ and /blog/<slug>/) live outside the archive build; keep them in the sitemap.
+    blog_urls = []
+    blog_dir = ROOT / "blog"
+    if (blog_dir / "index.html").exists():
+        blog_urls.append("/blog/")
+        for d in sorted(blog_dir.iterdir()):
+            if d.is_dir() and (d / "index.html").exists():
+                blog_urls.append(f"/blog/{d.name}/")
+    urls[1:1] = blog_urls
     lastmod = datetime.utcnow().strftime("%Y-%m-%d")
     entries = "\n".join(
         f"<url><loc>{ORIGIN}{u}</loc><lastmod>{lastmod}</lastmod></url>" for u in urls

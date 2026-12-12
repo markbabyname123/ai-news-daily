@@ -1,0 +1,30 @@
+/* Blog styles for AI News Daily (static pages under /blog/) */
+.post{max-width:740px;margin:0 auto;padding:56px 0 40px}
+.post-kicker{font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue);margin:0 0 14px}
+.post-kicker a{color:var(--blue);text-decoration:none}
+.post h1{font:800 clamp(30px,4.6vw,46px)/1.12 Manrope,sans-serif;letter-spacing:-1.6px;margin:0 0 16px}
+.post-meta{font-size:12px;color:#8a93a2;margin:0 0 34px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.post h2{font:800 25px/1.3 Manrope,sans-serif;letter-spacing:-.6px;margin:42px 0 12px}
+.post p{font-size:17px;line-height:1.78;color:#2b3342;margin:0 0 20px}
+.post a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
+.post-sources{margin-top:46px;padding:22px 26px;background:var(--bg);border:1px solid var(--line);border-radius:12px}
+.post-sources h2{font-size:16px;margin:0 0 10px;letter-spacing:0}
+.post-sources ul{margin:0;padding-left:20px}
+.post-sources li{font-size:14px;line-height:1.6;color:var(--muted);margin:6px 0}
+.post-back{margin-top:30px;font-size:14px!important}
+.blog-index h1{font:800 40px Manrope,sans-serif;letter-spacing:-1.4px;margin:10px 0 0}
+.blog-intro{color:var(--muted);font-size:15px;line-height:1.7;max-width:640px;margin:18px 0 30px}
+.blog-list{display:grid;gap:18px;max-width:820px}
+.blog-item{border:1px solid var(--line);border-radius:12px;padding:26px;background:#fff}
+.blog-item h2{font:700 24px/1.35 Manrope,sans-serif;letter-spacing:-.5px;margin:16px 0 10px}
+.blog-item h2 a{color:var(--ink);text-decoration:none}
+.blog-item h2 a:hover{color:var(--blue)}
+.blog-item p{font-size:14px;line-height:1.7;color:var(--muted);margin:0 0 16px}
+.blog-read{font-size:13px;color:var(--blue);font-weight:700;text-decoration:none}
+.home-blog{border:1px solid #e8ecff;background:#f5f7ff;border-radius:16px;padding:28px 32px;margin:40px 0 0;display:flex;justify-content:space-between;align-items:center;gap:26px}
+.home-blog h2{font:800 24px/1.3 Manrope,sans-serif;letter-spacing:-.6px;margin:8px 0 8px}
+.home-blog h2 a{color:var(--ink);text-decoration:none}
+.home-blog h2 a:hover{color:var(--blue)}
+.home-blog p{color:var(--muted);font-size:14px;line-height:1.65;margin:0;max-width:680px}
+.home-blog .outline-button{margin-top:0}
+@media(max-width:760px){.post{padding:38px 0 30px}.post p{font-size:16px}.home-blog{display:block;padding:22px}.home-blog .outline-button{margin-top:14px}}
