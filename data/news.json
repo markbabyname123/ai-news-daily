@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-12T19:27:16.374892+00:00",
+  "updated_at": "2026-12-12T21:20:27.707284+00:00",
   "articles": [
+    {
+      "id": "448c1ad557ea",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-12T20:50:56+00:00",
+      "date_label": "Dec 12, 2026"
+    },
     {
       "id": "fc7346e1d133",
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -340,16 +350,6 @@
       "category": "Tools",
       "published_at": "2026-12-10T00:00:00+00:00",
       "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "5bbdcb7ea144",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-09T22:26:39+00:00",
-      "date_label": "Dec 09, 2026"
     },
     {
       "id": "28093f77227e",
