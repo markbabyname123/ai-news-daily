@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-13T21:13:07.546083+00:00",
+  "updated_at": "2026-12-13T23:15:44.341144+00:00",
   "articles": [
+    {
+      "id": "7d9bd49f7a32",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-13T21:51:05+00:00",
+      "date_label": "Dec 13, 2026"
+    },
     {
       "id": "147ee710fd93",
       "title": "Claude users’ biggest request is AI safety",
@@ -269,16 +279,6 @@
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-10T15:00:00+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "01eb3d304f43",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-10T14:58:02+00:00",
       "date_label": "Dec 10, 2026"
     },
     {
