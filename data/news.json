@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T13:38:49.284866+00:00",
+  "updated_at": "2026-12-13T15:22:25.108226+00:00",
   "articles": [
     {
       "id": "448c1ad557ea",
@@ -629,16 +629,6 @@
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-02T20:00:00+00:00",
-      "date_label": "Dec 02, 2026"
-    },
-    {
-      "id": "8d911eb36001",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-12-02T15:06:47+00:00",
       "date_label": "Dec 02, 2026"
     }
   ]
