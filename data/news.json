@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-14T16:00:27.038291+00:00",
+  "updated_at": "2026-12-14T17:46:57.750640+00:00",
   "articles": [
+    {
+      "id": "974ad9b2839a",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "date_label": "Dec 14, 2026"
+    },
+    {
+      "id": "7ce666b206b0",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "date_label": "Dec 14, 2026"
+    },
     {
       "id": "833f860e6b5b",
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -876,26 +896,6 @@
       "title": "Who Gets the Better Model? Opportunity-Aware LLM Routing Under a Shared Premium Budget",
       "summary": "arXiv:2612.18560v1 Announce Type: new Abstract: Large language model (LLM) services often serve multiple users under a shared premium budget. This creates a distinct online routing problem: assigning a request to a premium model reduces the budget available to other users, while…",
       "url": "https://arxiv.org/abs/2612.18560",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_label": "Dec 14, 2026"
-    },
-    {
-      "id": "1c10728bba05",
-      "title": "MDO: A File Format for Teaching LLMs to Define a Design Space",
-      "summary": "arXiv:2612.18582v1 Announce Type: new Abstract: Large language models (LLMs) readily draft technical specifications and creative scripts in Markdown, yet autoregressive generation favors immediate commitment. On open-ended prompts, an LLM silently collapses unspoken trade-offs…",
-      "url": "https://arxiv.org/abs/2612.18582",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_label": "Dec 14, 2026"
-    },
-    {
-      "id": "0585dfb8322a",
-      "title": "REGENUI-BENCH: Evaluating Elicitation and Revision in Generative Interfaces",
-      "summary": "arXiv:2612.18589v1 Announce Type: new Abstract: Generative user interface (GenUI) agents build task-specific interfaces and often produce a reasonable first page, but real decisions rarely arrive fully specified: hard constraints remain hidden until elicited, and requirements…",
-      "url": "https://arxiv.org/abs/2612.18589",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-14T05:00:00+00:00",
