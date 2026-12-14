@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-14T21:22:29.092077+00:00",
+  "updated_at": "2026-12-14T23:34:56.642338+00:00",
   "articles": [
+    {
+      "id": "227cc7531f91",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-14T21:49:44+00:00",
+      "date_label": "Dec 14, 2026"
+    },
     {
       "id": "e818a8ac823d",
       "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
@@ -62,6 +72,26 @@
       "date_label": "Dec 14, 2026"
     },
     {
+      "id": "07658956d3a4",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "date_label": "Dec 14, 2026"
+    },
+    {
+      "id": "b614dacc701a",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-14T17:00:00+00:00",
+      "date_label": "Dec 14, 2026"
+    },
+    {
       "id": "7ce666b206b0",
       "title": "Google’s new Gemini agent takes on Muse and Instinct",
       "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
@@ -69,6 +99,16 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-14T17:00:00+00:00",
+      "date_label": "Dec 14, 2026"
+    },
+    {
+      "id": "062ab09e0119",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-14T12:00:00+00:00",
       "date_label": "Dec 14, 2026"
     },
     {
@@ -856,46 +896,6 @@
       "title": "An Epistemic First-Order Modal Logic for Actual Causality",
       "summary": "arXiv:2612.18425v1 Announce Type: new Abstract: We introduce an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions in the language, our approach builds on the first-order modal logic…",
       "url": "https://arxiv.org/abs/2612.18425",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_label": "Dec 14, 2026"
-    },
-    {
-      "id": "50383920f2be",
-      "title": "LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing",
-      "summary": "arXiv:2612.18432v1 Announce Type: new Abstract: Multimodal large language models can generate Scalable Vector Graphics (SVG) from text or images and edit existing designs. In real design work, however, each new instruction must be applied without breaking the existing design or…",
-      "url": "https://arxiv.org/abs/2612.18432",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_label": "Dec 14, 2026"
-    },
-    {
-      "id": "81039a355ef3",
-      "title": "ReachabilityBench: Diagnosing LLMs on Controlled Method-Reachability Tasks",
-      "summary": "arXiv:2612.18450v1 Announce Type: new Abstract: Large language models have been used for a variety of software engineering tasks. Existing benchmarks assess these models mostly based on the correctness of their answers. However, such an assessment provides little information…",
-      "url": "https://arxiv.org/abs/2612.18450",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_label": "Dec 14, 2026"
-    },
-    {
-      "id": "e015d39c099b",
-      "title": "AI for the Energy System - Review of a joint Workshop by IEA Wind Tasks 51 and 63",
-      "summary": "arXiv:2612.18456v1 Announce Type: new Abstract: This paper reports the findings of a workshop on AI in the Energy System held in April 2026 in Paris and organised jointly by IEA Wind Tasks 51 and 25/63. Electric grid systems aiming to operate with high penetrations of…",
-      "url": "https://arxiv.org/abs/2612.18456",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_label": "Dec 14, 2026"
-    },
-    {
-      "id": "0a34781ae8f1",
-      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-      "summary": "arXiv:2612.18501v1 Announce Type: new Abstract: Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50…",
-      "url": "https://arxiv.org/abs/2612.18501",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-14T05:00:00+00:00",
