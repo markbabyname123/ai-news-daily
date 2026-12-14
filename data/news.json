@@ -1,14 +1,44 @@
 {
-  "updated_at": "2026-12-14T17:46:57.750640+00:00",
+  "updated_at": "2026-12-14T19:37:50.198676+00:00",
   "articles": [
     {
       "id": "974ad9b2839a",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "source": "OpenAI News",
-      "category": "ChatGPT",
+      "category": "OpenAI",
       "published_at": "2026-12-14T20:00:00+00:00",
+      "date_label": "Dec 14, 2026"
+    },
+    {
+      "id": "9659f4d37309",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-14T19:32:28+00:00",
+      "date_label": "Dec 14, 2026"
+    },
+    {
+      "id": "13c687123e33",
+      "title": "The AI clone economy",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys),…",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-14T18:07:49+00:00",
+      "date_label": "Dec 14, 2026"
+    },
+    {
+      "id": "db0dc8bb8f48",
+      "title": "Meet Skydive",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
+      "published_at": "2026-12-14T18:00:00+00:00",
       "date_label": "Dec 14, 2026"
     },
     {
@@ -868,36 +898,6 @@
       "url": "https://arxiv.org/abs/2612.18531",
       "source": " arXiv AI",
       "category": "Policy",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_label": "Dec 14, 2026"
-    },
-    {
-      "id": "5718f883f65b",
-      "title": "Agentic Artificial Intelligence for Distributed Large Multimodal Models",
-      "summary": "arXiv:2612.18534v1 Announce Type: new Abstract: The growing demand for AI assistants in Internet of Things systems is driving large multimodal models (LMMs) from the cloud to the network edge for low-latency, trustworthy, and personalized services. However, current LMM-based…",
-      "url": "https://arxiv.org/abs/2612.18534",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_label": "Dec 14, 2026"
-    },
-    {
-      "id": "53897abcfb4b",
-      "title": "SROT: Semi-Relaxed Optimal Transport for Targeted Instruction Data Selection",
-      "summary": "arXiv:2612.18543v1 Announce Type: new Abstract: Instruction tuning is essential for adapting Large Language Models (LLMs), yet large heterogeneous instruction pools often contain irrelevant and redundant samples for a given target task. Existing influence-based selection methods…",
-      "url": "https://arxiv.org/abs/2612.18543",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_label": "Dec 14, 2026"
-    },
-    {
-      "id": "1cdcecf79df3",
-      "title": "Who Gets the Better Model? Opportunity-Aware LLM Routing Under a Shared Premium Budget",
-      "summary": "arXiv:2612.18560v1 Announce Type: new Abstract: Large language model (LLM) services often serve multiple users under a shared premium budget. This creates a distinct online routing problem: assigning a request to a premium model reduces the budget available to other users, while…",
-      "url": "https://arxiv.org/abs/2612.18560",
-      "source": " arXiv AI",
-      "category": "Research",
       "published_at": "2026-12-14T05:00:00+00:00",
       "date_label": "Dec 14, 2026"
     }
