@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-14T19:37:50.198676+00:00",
+  "updated_at": "2026-12-14T21:22:29.092077+00:00",
   "articles": [
+    {
+      "id": "e818a8ac823d",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-14T20:41:52+00:00",
+      "date_label": "Dec 14, 2026"
+    },
     {
       "id": "974ad9b2839a",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -9,6 +19,16 @@
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-14T20:00:00+00:00",
+      "date_label": "Dec 14, 2026"
+    },
+    {
+      "id": "025a559b3b58",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-14T19:38:11+00:00",
       "date_label": "Dec 14, 2026"
     },
     {
@@ -878,26 +898,6 @@
       "url": "https://arxiv.org/abs/2612.18501",
       "source": " arXiv AI",
       "category": "Research",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_label": "Dec 14, 2026"
-    },
-    {
-      "id": "44b1d1c4fc5a",
-      "title": "Learning Monitorable Specifications for Early Failure Detection via Robustness-Guided Memetic Search",
-      "summary": "arXiv:2612.18518v1 Announce Type: new Abstract: Early failure detection aims at identifying precursors of system failures early enough to enable corrective intervention. One promising approach is to learn interpretable temporal logic specifications from historical system traces…",
-      "url": "https://arxiv.org/abs/2612.18518",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_label": "Dec 14, 2026"
-    },
-    {
-      "id": "65e5ee8162ed",
-      "title": "Edge-Authored, Cloud-Advised: Sparse Candidate Guidance for Collaborative LLM Decoding",
-      "summary": "arXiv:2612.18531v1 Announce Type: new Abstract: We study information-asymmetric edge--cloud generation, where a stronger cloud model observes only cloud-visible context and the committed prefix, while the edge additionally holds local-only policy or state and final token-commit…",
-      "url": "https://arxiv.org/abs/2612.18531",
-      "source": " arXiv AI",
-      "category": "Policy",
       "published_at": "2026-12-14T05:00:00+00:00",
       "date_label": "Dec 14, 2026"
     }

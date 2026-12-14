@@ -2,6 +2,16 @@
   "date": "2026-12-14",
   "articles": [
     {
+      "id": "e818a8ac823d",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-14T20:41:52+00:00",
+      "date_label": "Dec 14, 2026"
+    },
+    {
       "id": "974ad9b2839a",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
@@ -9,6 +19,16 @@
       "source": "OpenAI News",
       "category": "ChatGPT",
       "published_at": "2026-12-14T20:00:00+00:00",
+      "date_label": "Dec 14, 2026"
+    },
+    {
+      "id": "025a559b3b58",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-14T19:38:11+00:00",
       "date_label": "Dec 14, 2026"
     },
     {
