@@ -2,6 +2,36 @@
   "date": "2026-12-15",
   "articles": [
     {
+      "id": "470c3da240f3",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-15T18:00:53+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "4e15380ee7ce",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "e86aae62215a",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
       "id": "b0322f4778df",
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "summary": "Open the original source for the full announcement, reporting and context.",

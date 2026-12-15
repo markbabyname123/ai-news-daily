@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-15T17:40:28.728738+00:00",
+  "updated_at": "2026-12-15T19:38:43.093248+00:00",
   "articles": [
+    {
+      "id": "470c3da240f3",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-15T18:00:53+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "4e15380ee7ce",
+      "title": "The judgement bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "e86aae62215a",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "date_label": "Dec 15, 2026"
+    },
     {
       "id": "b0322f4778df",
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -44,7 +74,7 @@
     {
       "id": "e719e468787f",
       "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
       "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
       "source": "TechCrunch AI",
       "category": "Startups",
@@ -54,7 +84,7 @@
     {
       "id": "b9a90148188f",
       "title": "Claude now lets you create widgets on iOS and Android",
-      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
       "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
       "source": "TechCrunch AI",
       "category": "Startups",
@@ -868,36 +898,6 @@
       "url": "https://arxiv.org/abs/2612.20219",
       "source": " arXiv AI",
       "category": "Research",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "date_label": "Dec 15, 2026"
-    },
-    {
-      "id": "1eabbfdc1f6e",
-      "title": "RhetoriFact: Dissociating Truth Discrimination from Equivalence Recognition in Evidence-Grounded LLM Judges",
-      "summary": "arXiv:2612.20370v1 Announce Type: new Abstract: LLM judges are widely used for fact-checking and preference ranking, yet it remains unclear whether rhetorical style still sways them once explicit evidence is provided. We address this by separating pairwise evaluation into two…",
-      "url": "https://arxiv.org/abs/2612.20370",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "date_label": "Dec 15, 2026"
-    },
-    {
-      "id": "b97d39c2c374",
-      "title": "QwenPaw-Data 2.0: An Agentic Data System for Reliable and Adaptive Enterprise Analytics",
-      "summary": "arXiv:2612.20375v1 Announce Type: new Abstract: Enterprise analytics requires systems to track changing business definitions, resolve intent through interaction, and improve analytical methods across tasks. We present QwenPaw-Data 2.0, a manageable and evolvable agentic data…",
-      "url": "https://arxiv.org/abs/2612.20375",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "date_label": "Dec 15, 2026"
-    },
-    {
-      "id": "1ff0cc7fbaf5",
-      "title": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
-      "summary": "arXiv:2612.20402v1 Announce Type: new Abstract: Mechanistic interpretability explains LLM behavior through circuit claims, such as ``attention head 9.9 matters more than head 10.0''. Existing techniques give each component one importance score, measured on one prompt set. Yet on…",
-      "url": "https://arxiv.org/abs/2612.20402",
-      "source": " arXiv AI",
-      "category": "ChatGPT",
       "published_at": "2026-12-15T05:00:00+00:00",
       "date_label": "Dec 15, 2026"
     }
