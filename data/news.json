@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-14T23:34:56.642338+00:00",
+  "updated_at": "2026-12-15T01:53:49.715493+00:00",
   "articles": [
+    {
+      "id": "c2212ada8cb5",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-15T00:46:47+00:00",
+      "date_label": "Dec 15, 2026"
+    },
     {
       "id": "227cc7531f91",
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
@@ -13,7 +23,7 @@
     },
     {
       "id": "e818a8ac823d",
-      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
       "summary": "Perplexity's pivot to enterprise AI is working.",
       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
       "source": "TechCrunch AI",
@@ -886,16 +896,6 @@
       "title": "Illusion of Progress: How a Single Bit of Feedback Can Overfit a Fixed Benchmark",
       "summary": "arXiv:2612.18423v1 Announce Type: new Abstract: A benchmark that repeatedly guides model choices serves as a validation set. We track the gap between benchmark and independent test accuracy in searches with random changes or classifier code written by Qwen3.8-27B. In a…",
       "url": "https://arxiv.org/abs/2612.18423",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-14T05:00:00+00:00",
-      "date_label": "Dec 14, 2026"
-    },
-    {
-      "id": "4e4dcc425923",
-      "title": "An Epistemic First-Order Modal Logic for Actual Causality",
-      "summary": "arXiv:2612.18425v1 Announce Type: new Abstract: We introduce an epistemic first-order modal logic for reasoning about actual causality. Unlike previous attempts that involved second-order logical constructions in the language, our approach builds on the first-order modal logic…",
-      "url": "https://arxiv.org/abs/2612.18425",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-14T05:00:00+00:00",
