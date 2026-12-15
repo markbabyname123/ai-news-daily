@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-15T19:38:43.093248+00:00",
+  "updated_at": "2026-12-15T21:23:17.051672+00:00",
   "articles": [
+    {
+      "id": "efb8d0597200",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-15T20:49:47+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "520da783f1f0",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-15T20:28:45+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "e21ede455f0f",
+      "title": "AI agents are running into a busywork problem",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-15T19:48:51+00:00",
+      "date_label": "Dec 15, 2026"
+    },
     {
       "id": "470c3da240f3",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -866,36 +896,6 @@
       "title": "Intelligent Dialog Agent Modeling in Human-Centered Artificial Intelligence Applications",
       "summary": "arXiv:2612.20172v1 Announce Type: new Abstract: Dialog systems have been integral in which ways humans and AI models can interact across multiple domains such as healthcare, customer service, and education. With the recent advancements in deep learning and pre-trained language…",
       "url": "https://arxiv.org/abs/2612.20172",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "date_label": "Dec 15, 2026"
-    },
-    {
-      "id": "24704739ed22",
-      "title": "When you tell an AI agent to stop, what actually stops? HaltBench and the evidence for permission withdrawal",
-      "summary": "arXiv:2612.20191v1 Announce Type: new Abstract: Can an operator stop the worker executing an action and still fail to prevent it? In 16 live trials with one agent configuration and a local outbox, every original worker stopped before writing. Under the same withdrawal rule, a…",
-      "url": "https://arxiv.org/abs/2612.20191",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "date_label": "Dec 15, 2026"
-    },
-    {
-      "id": "b4d719468484",
-      "title": "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training",
-      "summary": "arXiv:2612.20208v1 Announce Type: new Abstract: Frontier AI safety cases are moving from sketches to practice. A safety case is a structured, evidence-based argument that a system is acceptably safe for a defined application and environment. Use of safety cases is…",
-      "url": "https://arxiv.org/abs/2612.20208",
-      "source": " arXiv AI",
-      "category": "OpenAI",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "date_label": "Dec 15, 2026"
-    },
-    {
-      "id": "d519efba6d84",
-      "title": "U-tagging: Estimating & Communicating Claim-Level Uncertainty in Language Models via Markup",
-      "summary": "arXiv:2612.20219v1 Announce Type: new Abstract: The tendency of large language model (LLM) chatbots to produce authoritative but incorrect statements has motivated research into quantifying and communicating their uncertainty. Recent works focus on linguistic means, either…",
-      "url": "https://arxiv.org/abs/2612.20219",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-15T05:00:00+00:00",
