@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-16T02:52:39.655881+00:00",
+  "updated_at": "2026-12-16T04:54:14.383215+00:00",
   "articles": [
+    {
+      "id": "559b11a7864c",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-16T03:42:00+00:00",
+      "date_label": "Dec 16, 2026"
+    },
     {
       "id": "210921403214",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -886,16 +896,6 @@
       "title": "PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents",
       "summary": "arXiv:2612.20095v1 Announce Type: new Abstract: Mobile GUI agents now navigate confidently across apps, but a capability one level above navigation remains unmeasured: once at the right screens, do they use the information there in a way that reflects the user's preferences? We…",
       "url": "https://arxiv.org/abs/2612.20095",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "date_label": "Dec 15, 2026"
-    },
-    {
-      "id": "36a2e05cfecb",
-      "title": "CARTA: Composing and Preserving Relational Structure for Deep-Search Training",
-      "summary": "arXiv:2612.20124v1 Announce Type: new Abstract: Training deep-search agents requires tasks that combine relational depth, branching, and cross-path coupling. Longer chains alone need not provide such composition, and the intended dependencies may be lost in generated questions…",
-      "url": "https://arxiv.org/abs/2612.20124",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-15T05:00:00+00:00",
