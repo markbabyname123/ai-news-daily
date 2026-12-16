@@ -1060,6 +1060,26 @@
       "category": "Startups",
       "published_at": "2026-12-15T00:46:47+00:00",
       "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "1e8315f87eba",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "b8d15c129b89",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "date_label": "Dec 15, 2026"
     }
   ]
 }
