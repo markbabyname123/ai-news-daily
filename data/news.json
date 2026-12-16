@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:10:22.741218+00:00",
+  "updated_at": "2026-12-16T09:07:38.221279+00:00",
   "articles": [
     {
       "id": "559b11a7864c",
@@ -680,16 +680,6 @@
       "category": "Tools",
       "published_at": "2026-12-07T00:00:00+00:00",
       "date_label": "Dec 07, 2026"
-    },
-    {
-      "id": "4f74d0be6288",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "date_label": "Dec 05, 2026"
     }
   ]
 }
