@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-16T14:59:14.247108+00:00",
+  "updated_at": "2026-12-16T16:52:28.914356+00:00",
   "articles": [
+    {
+      "id": "1b15cdfebb47",
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-16T15:54:58+00:00",
+      "date_label": "Dec 16, 2026"
+    },
+    {
+      "id": "d03961aee73e",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-16T15:34:04+00:00",
+      "date_label": "Dec 16, 2026"
+    },
     {
       "id": "7ab54a461168",
       "title": "Bots have taken over the internet. The data confirms it",
@@ -39,6 +59,16 @@
       "source": "MIT Technology Review AI",
       "category": "Research",
       "published_at": "2026-12-16T13:00:00+00:00",
+      "date_label": "Dec 16, 2026"
+    },
+    {
+      "id": "b274f631b750",
+      "title": "Hugging Face Memo Series",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-16T12:20:44+00:00",
       "date_label": "Dec 16, 2026"
     },
     {
@@ -866,36 +896,6 @@
       "title": "Complete Conflict-Based Search for Multi-Agent Path Finding",
       "summary": "arXiv:2612.24166v1 Announce Type: new Abstract: Conflict-Based Search (CBS) is a widely used optimal algorithm for the multi-agent pathfinding problem (MAPF), with numerous variants and extensions. However, CBS is not complete: on unsolvable instances, it may indefinitely…",
       "url": "https://arxiv.org/abs/2612.24166",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "3b8b8a950dc1",
-      "title": "Learning Notions of Responsibility: From PAC Learnability to Neural Networks and LLMs",
-      "summary": "arXiv:2612.24168v1 Announce Type: new Abstract: Responsibility is one of the more pivotal notions that AI systems must understand to be able to assess the ethical implications of their own and others' behaviors. Yet, in spite of its importance, the computational and…",
-      "url": "https://arxiv.org/abs/2612.24168",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "a9ad0f264410",
-      "title": "Expert Modulated Safety Shields",
-      "summary": "arXiv:2612.24183v1 Announce Type: new Abstract: Runtime safety shields enforce formal constraints by blocking potentially unsafe actions. This approach does not differentiate between the remaining admissible actions and may promote unpleasantly hard interventions, motivating the…",
-      "url": "https://arxiv.org/abs/2612.24183",
-      "source": " arXiv AI",
-      "category": "Policy",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "5a5c75df7644",
-      "title": "SPOT: Spotting Product incOnsistencies Through Multimodal Representation Learning",
-      "summary": "arXiv:2612.24215v1 Announce Type: new Abstract: Grounded multimodal systems presuppose that the evidence they consume is mutually supporting--that visual and textual elements describing the same entity agree. Verifying that this holds is a fundamental challenge in any domain…",
-      "url": "https://arxiv.org/abs/2612.24215",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-16T05:00:00+00:00",
