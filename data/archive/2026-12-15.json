@@ -2,6 +2,26 @@
   "date": "2026-12-15",
   "articles": [
     {
+      "id": "210921403214",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-15T23:48:41+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "806193fe1593",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-15T23:35:00+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
       "id": "eecd25eb3c4a",
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",

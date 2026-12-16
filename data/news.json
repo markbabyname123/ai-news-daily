@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-15T23:29:21.041265+00:00",
+  "updated_at": "2026-12-16T01:24:46.740705+00:00",
   "articles": [
+    {
+      "id": "210921403214",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-15T23:48:41+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "806193fe1593",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-15T23:35:00+00:00",
+      "date_label": "Dec 15, 2026"
+    },
     {
       "id": "eecd25eb3c4a",
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
@@ -876,26 +896,6 @@
       "title": "CARTA: Composing and Preserving Relational Structure for Deep-Search Training",
       "summary": "arXiv:2612.20124v1 Announce Type: new Abstract: Training deep-search agents requires tasks that combine relational depth, branching, and cross-path coupling. Longer chains alone need not provide such composition, and the intended dependencies may be lost in generated questions…",
       "url": "https://arxiv.org/abs/2612.20124",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "date_label": "Dec 15, 2026"
-    },
-    {
-      "id": "a990a5de2ffd",
-      "title": "LAP: Learning-Augmented Partitioning for Accelerating Global Optimization of Nonconvex QCQPs",
-      "summary": "arXiv:2612.20131v1 Announce Type: new Abstract: Nonconvex quadratically constrained quadratic programs (QCQPs) arise throughout power systems, control, signal processing, and machine learning, yet remain expensive to solve globally because initial convex relaxations can be weak…",
-      "url": "https://arxiv.org/abs/2612.20131",
-      "source": " arXiv AI",
-      "category": "Policy",
-      "published_at": "2026-12-15T05:00:00+00:00",
-      "date_label": "Dec 15, 2026"
-    },
-    {
-      "id": "68b258450907",
-      "title": "Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior",
-      "summary": "arXiv:2612.20160v1 Announce Type: new Abstract: Computational ethology has converged on a default workflow: annotate keypoints, train a pose estimator, and infer behavior from coordinates. As vision-language models (VLMs) automate keypoint drafting and video reasoning, a…",
-      "url": "https://arxiv.org/abs/2612.20160",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-15T05:00:00+00:00",
