@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-16T18:55:21.158523+00:00",
+  "updated_at": "2026-12-16T20:52:09.530202+00:00",
   "articles": [
+    {
+      "id": "fbae1bb278ce",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-16T20:48:54+00:00",
+      "date_label": "Dec 16, 2026"
+    },
+    {
+      "id": "021ea967d0cb",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-16T20:40:00+00:00",
+      "date_label": "Dec 16, 2026"
+    },
+    {
+      "id": "0ad3c50397ec",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-16T20:38:07+00:00",
+      "date_label": "Dec 16, 2026"
+    },
+    {
+      "id": "c0a2bc366fa1",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-16T19:13:34+00:00",
+      "date_label": "Dec 16, 2026"
+    },
     {
       "id": "cf427f988965",
       "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
@@ -856,46 +896,6 @@
       "title": "TutorForge: Learning to Assist, Not to Tell---A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma",
       "summary": "arXiv:2612.24061v1 Announce Type: new Abstract: Large language models are increasingly used for tutoring, making one-on-one instruction available at scale. Recent approaches optimize pedagogical behavior or dialogue outcomes, but their objectives do not distinguish learner…",
       "url": "https://arxiv.org/abs/2612.24061",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "b97b23621f6e",
-      "title": "Measurable planning signals rarely govern action in chain-of-thought language agents",
-      "summary": "arXiv:2612.24075v1 Announce Type: new Abstract: Language models increasingly act through external tools, altering the environments on which later actions depend. Predicting whether such agents will adapt when downstream outcomes shift requires knowing which decision strategy…",
-      "url": "https://arxiv.org/abs/2612.24075",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "030fb1861a8c",
-      "title": "From mentoring to co-creation: research visions for trustworthy data \\& AI pipelines from the ADBIS 2025 doctoral consortium school",
-      "summary": "arXiv:2612.24091v1 Announce Type: new Abstract: This paper reports on the ADBIS 2025 Doctoral Consortium School (DCS), a mentor-supported and collaboration-oriented format that rethinks traditional doctoral consortia through collective problem framing, interdisciplinary…",
-      "url": "https://arxiv.org/abs/2612.24091",
-      "source": " arXiv AI",
-      "category": "Policy",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "e42b345d1c74",
-      "title": "KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU",
-      "summary": "arXiv:2612.24105v1 Announce Type: new Abstract: As AI workloads demand more computation, accelerating operators that account for a substantial share of runtime can reduce overall latency. Large language models (LLMs) can use hardware feedback to iteratively refine kernel…",
-      "url": "https://arxiv.org/abs/2612.24105",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "ff638c1521ce",
-      "title": "Redescription of Spatial Representations for Reinforcement Learning",
-      "summary": "arXiv:2612.24115v1 Announce Type: new Abstract: In discrete reinforcement learning with continuous state spaces, coarse representations can hide important local differences, while fine representations increase learning and planning costs. This article studies adaptive…",
-      "url": "https://arxiv.org/abs/2612.24115",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-16T05:00:00+00:00",
