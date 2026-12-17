@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-17T18:55:36.063845+00:00",
+  "updated_at": "2026-12-17T20:50:02.803853+00:00",
   "articles": [
+    {
+      "id": "a4b671a4dff5",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T19:55:41+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "63d8af9cb5af",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities…",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T19:30:32+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "26040c66e29c",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-17T19:24:18+00:00",
+      "date_label": "Dec 17, 2026"
+    },
     {
       "id": "a7698175fa0a",
       "title": "Mistral takes aim at China’s open AI dominance with two new models",
@@ -866,36 +896,6 @@
       "title": "FirmSafeEval: A Framework for Inconsistency Reporting in Multilingual Safety Evaluations",
       "summary": "arXiv:2612.25178v1 Announce Type: cross Abstract: The design of increasingly capable generative AI models brings with it challenges in ensuring their safety and reliability across global use. Several studies have shown that the language of interaction disproportionately affects…",
       "url": "https://arxiv.org/abs/2612.25178",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "f73b5f57cff5",
-      "title": "SIRCL: Systematic Prompt Design for Single-Inference Root Cause Localization in Microservices",
-      "summary": "arXiv:2612.25183v1 Announce Type: cross Abstract: Root cause localization (RCL), which pinpoints the faulty service during a microservice incident, is a central AIOps task that must be accurate, fast, and inexpensive enough to run routinely at scale. Recent LLM-based RCL methods…",
-      "url": "https://arxiv.org/abs/2612.25183",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "a6e22b27daa3",
-      "title": "Towards Model-Ready AI for Apple Shelf-Life Estimation: A Fruit-Proximal Sensing Framework",
-      "summary": "arXiv:2612.25199v1 Announce Type: cross Abstract: Reliable apple shelf life prediction using AI requires exposure histories linked to defined biological outcomes. This paper presents a functional, three-dimensional printed smart apple and a framework for preparing fruit-proximal…",
-      "url": "https://arxiv.org/abs/2612.25199",
-      "source": " arXiv AI",
-      "category": "Startups",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "067093e6cf77",
-      "title": "Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure",
-      "summary": "arXiv:2612.25201v1 Announce Type: cross Abstract: Between 2023 and 2026, social robotics adopted large language models by placing them off the device; this critical review asks what that placement cost in deployment, interaction, and evidence. It reads the literature for four…",
-      "url": "https://arxiv.org/abs/2612.25201",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-17T05:00:00+00:00",
