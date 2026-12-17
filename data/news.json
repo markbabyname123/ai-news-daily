@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-17T02:54:55.998611+00:00",
+  "updated_at": "2026-12-17T04:56:31.355556+00:00",
   "articles": [
+    {
+      "id": "c15a5e33bf07",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T04:53:24+00:00",
+      "date_label": "Dec 17, 2026"
+    },
     {
       "id": "cde412459023",
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -886,16 +896,6 @@
       "title": "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM",
       "summary": "arXiv:2612.23954v1 Announce Type: new Abstract: Computational Fluid Dynamics (CFD) simulations are central to numerous industrial applications, yet involve complex workflows that demand substantial domain expertise. To lower this barrier, large language models (LLMs) equipped…",
       "url": "https://arxiv.org/abs/2612.23954",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "a0d716f7a320",
-      "title": "Still a Gold Mine: Algorithm-Engineering Case Studies and Open Questions in Computational Statistics",
-      "summary": "arXiv:2612.23956v1 Announce Type: new Abstract: Fifty years ago, Michael Ian Shamos described statistics as a \"gold mine\" for applied computational complexity. This perspective argues that AI-assisted mathematical reasoning and agentic research-software engineering have changed…",
-      "url": "https://arxiv.org/abs/2612.23956",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-16T05:00:00+00:00",
