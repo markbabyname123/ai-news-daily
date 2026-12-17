@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-16T22:45:40.758417+00:00",
+  "updated_at": "2026-12-17T01:10:53.335717+00:00",
   "articles": [
+    {
+      "id": "cde412459023",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T01:09:22+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "7fbfe78b4ab7",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-17T00:21:58+00:00",
+      "date_label": "Dec 17, 2026"
+    },
     {
       "id": "3c21eefd6820",
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -878,26 +898,6 @@
       "url": "https://arxiv.org/abs/2612.23956",
       "source": " arXiv AI",
       "category": "Research",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "354272d2a337",
-      "title": "Guidelines as Control Logic for Multimodal Sequential Clinical Decision-Making",
-      "summary": "arXiv:2612.23986v1 Announce Type: new Abstract: Real-world clinical decision-making is dynamic, requiring clinicians to continuously acquire patient information and make sequential decisions according to Clinical Practice Guidelines (CPGs). Existing approaches typically…",
-      "url": "https://arxiv.org/abs/2612.23986",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-16T05:00:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "a75596a16933",
-      "title": "Certified Capability Identification in Controlled Probabilistic Automata",
-      "summary": "arXiv:2612.24038v1 Announce Type: new Abstract: A probing agent interacting with a system to decide which of its hidden properties is active often faces constraints that standard active testing ignores. For instance, a probe could become available only after earlier actions…",
-      "url": "https://arxiv.org/abs/2612.24038",
-      "source": " arXiv AI",
-      "category": "Policy",
       "published_at": "2026-12-16T05:00:00+00:00",
       "date_label": "Dec 16, 2026"
     }
