@@ -2,6 +2,16 @@
   "date": "2026-12-17",
   "articles": [
     {
+      "id": "a12bc9dd0fdd",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T15:21:16+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
       "id": "e8802cddc072",
       "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
       "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",

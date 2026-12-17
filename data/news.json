@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-17T14:57:01.161892+00:00",
+  "updated_at": "2026-12-17T16:53:40.090450+00:00",
   "articles": [
+    {
+      "id": "a12bc9dd0fdd",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T15:21:16+00:00",
+      "date_label": "Dec 17, 2026"
+    },
     {
       "id": "e8802cddc072",
       "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
@@ -886,16 +896,6 @@
       "title": "Design of Hybrid Wind Turbine with Embedded Mechanical Storage providing Dispatch Capability",
       "summary": "arXiv:2612.25236v1 Announce Type: cross Abstract: Wind power is one of the lowest cost, fastest growing options to reduce CO2 emissions globally. Variability is the major barrier for its comprehensive replacement of fossil alternatives. Despite intensive efforts, battery storage…",
       "url": "https://arxiv.org/abs/2612.25236",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "d429ef2d36ac",
-      "title": "Web Automatic Investigator (WAI): an Agentic Framework for Regulatory Multimodal Analysis of Web Contents",
-      "summary": "arXiv:2612.25240v1 Announce Type: cross Abstract: The increasing adoption of Artificial Intelligence (AI) into Supervisory Technology (SupTech) has significantly transformed and accelerated many supervisory activities; yet, several tasks still require supervisors to manually…",
-      "url": "https://arxiv.org/abs/2612.25240",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-17T05:00:00+00:00",
