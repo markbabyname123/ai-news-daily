@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-17T13:03:15.255602+00:00",
+  "updated_at": "2026-12-17T14:57:01.161892+00:00",
   "articles": [
+    {
+      "id": "e8802cddc072",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T14:30:22+00:00",
+      "date_label": "Dec 17, 2026"
+    },
     {
       "id": "ae3d9de5f0b5",
       "title": "These 10 charts show what changed in AI in 2026",
@@ -888,16 +898,6 @@
       "url": "https://arxiv.org/abs/2612.25240",
       "source": " arXiv AI",
       "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "5b5ee3f30dc9",
-      "title": "From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review",
-      "summary": "arXiv:2612.25241v1 Announce Type: cross Abstract: The rapid growth of AI conference submissions is putting new pressure on peer review. AI reviewer systems are increasingly proposed as support, but prior work leaves unresolved what responsibility their outputs should carry when…",
-      "url": "https://arxiv.org/abs/2612.25241",
-      "source": " arXiv AI",
-      "category": "ChatGPT",
       "published_at": "2026-12-17T05:00:00+00:00",
       "date_label": "Dec 17, 2026"
     }
