@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-17T09:00:04.722714+00:00",
+  "updated_at": "2026-12-17T10:53:17.042137+00:00",
   "articles": [
+    {
+      "id": "ae3d9de5f0b5",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and…",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-17T09:40:09+00:00",
+      "date_label": "Dec 17, 2026"
+    },
     {
       "id": "3da19c99a488",
       "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
@@ -888,16 +898,6 @@
       "url": "https://arxiv.org/abs/2612.25241",
       "source": " arXiv AI",
       "category": "ChatGPT",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "3925e19e5c73",
-      "title": "Wikis That Disagree: Pluralism as a Representation Primitive for Deliberative Knowledge Systems",
-      "summary": "arXiv:2612.25242v1 Announce Type: cross Abstract: Cooperative information systems increasingly rely on LLM-curated shared knowledge bases: schema-constrained archives that accumulate structured evidence across queries rather than re-deriving it from scratch on every call. In…",
-      "url": "https://arxiv.org/abs/2612.25242",
-      "source": " arXiv AI",
-      "category": "Policy",
       "published_at": "2026-12-17T05:00:00+00:00",
       "date_label": "Dec 17, 2026"
     }

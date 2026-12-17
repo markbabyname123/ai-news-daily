@@ -2,6 +2,16 @@
   "date": "2026-12-17",
   "articles": [
     {
+      "id": "ae3d9de5f0b5",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and…",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-17T09:40:09+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
       "id": "3da19c99a488",
       "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
       "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to…",
