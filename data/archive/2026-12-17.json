@@ -2,6 +2,86 @@
   "date": "2026-12-17",
   "articles": [
     {
+      "id": "a7698175fa0a",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T18:29:37+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "e5f0b4156fa3",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T18:09:35+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "96e93181cf89",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T18:00:31+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "0cdb6ac63772",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T18:00:08+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "ee706ac25855",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "aa3ea7c82288",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-17T17:42:57+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "87588e29dd02",
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "1469eee72458",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
       "id": "a12bc9dd0fdd",
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
       "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",

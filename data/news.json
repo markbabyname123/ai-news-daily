@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-17T16:53:40.090450+00:00",
+  "updated_at": "2026-12-17T18:55:36.063845+00:00",
   "articles": [
+    {
+      "id": "a7698175fa0a",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T18:29:37+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "e5f0b4156fa3",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T18:09:35+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "96e93181cf89",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T18:00:31+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "0cdb6ac63772",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T18:00:08+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "ee706ac25855",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "aa3ea7c82288",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-17T17:42:57+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "87588e29dd02",
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "1469eee72458",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "date_label": "Dec 17, 2026"
+    },
     {
       "id": "a12bc9dd0fdd",
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -816,86 +896,6 @@
       "title": "Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure",
       "summary": "arXiv:2612.25201v1 Announce Type: cross Abstract: Between 2023 and 2026, social robotics adopted large language models by placing them off the device; this critical review asks what that placement cost in deployment, interaction, and evidence. It reads the literature for four…",
       "url": "https://arxiv.org/abs/2612.25201",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "7ec5b69bc632",
-      "title": "How Fine-Grained Audience Profiling Shapes LLM Audience Simulation: A Study of Chinese Cultural Short Videos",
-      "summary": "arXiv:2612.25202v1 Announce Type: cross Abstract: Short videos have become an important medium for disseminating Chinese culture, yet evaluating their communication effectiveness has long relied on human-subject testing, which is often costly. Focusing on Chinese cultural short…",
-      "url": "https://arxiv.org/abs/2612.25202",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "b88dac4a364b",
-      "title": "AI in IR: Replicating International Relations Experiments on Large Language Models",
-      "summary": "arXiv:2612.25204v1 Announce Type: cross Abstract: Researchers and foreign-policy practitioners increasingly use large language models. How do these models think about international politics? I address this question by administering six questions from a Teaching, Research, and…",
-      "url": "https://arxiv.org/abs/2612.25204",
-      "source": " arXiv AI",
-      "category": "Policy",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "6ff4b821bee2",
-      "title": "AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?",
-      "summary": "arXiv:2612.25206v1 Announce Type: cross Abstract: Production kernel optimization aims to improve an existing implementation while preserving its interfaces and tested behavior and controlling performance regressions across workloads. Evaluating coding agents in this setting…",
-      "url": "https://arxiv.org/abs/2612.25206",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "bd00152f44ef",
-      "title": "fMRI Emotion Recognition",
-      "summary": "arXiv:2612.25214v1 Announce Type: cross Abstract: Previous studies have shown that observing facial expressions can trigger automatic mimicry and corresponding emotional neural responses. However, it remains unclear whether the emotion-related responses can be reliably decoded…",
-      "url": "https://arxiv.org/abs/2612.25214",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "4608e98971fc",
-      "title": "Zero: Programming Long-Horizon Mathematical Research Across Agents and Tools",
-      "summary": "arXiv:2612.25223v1 Announce Type: cross Abstract: We introduce $\\textsc{Zero}$, a new framework for programming long-horizon mathematical research. $\\textsc{Zero}$ represents research procedures as executable workflows. A meta-agent constructs and revises these workflows, while…",
-      "url": "https://arxiv.org/abs/2612.25223",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "6e45b162931d",
-      "title": "Wenbo: Scaling Agent Reasoning via Dynamic DAG Scheduling",
-      "summary": "arXiv:2612.25224v1 Announce Type: cross Abstract: Large-scale LLM agent serving suffers from resource fragmentation because existing systems assign each task a fixed bundle of GPU and CPU resources. We present Wenbo, a DAG-centric execution system that builds executable DAGs…",
-      "url": "https://arxiv.org/abs/2612.25224",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "559238d37819",
-      "title": "Generative pretraining and measurement calibration for recovery of electroencephalographic contrasts",
-      "summary": "arXiv:2612.25230v1 Announce Type: cross Abstract: Partially observed electroencephalography (EEG) trials contain measurements that can improve comparisons of brain responses across experimental conditions. Recovering this information requires a link between waveform…",
-      "url": "https://arxiv.org/abs/2612.25230",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "e5b4445e3f70",
-      "title": "Design of Hybrid Wind Turbine with Embedded Mechanical Storage providing Dispatch Capability",
-      "summary": "arXiv:2612.25236v1 Announce Type: cross Abstract: Wind power is one of the lowest cost, fastest growing options to reduce CO2 emissions globally. Variability is the major barrier for its comprehensive replacement of fossil alternatives. Despite intensive efforts, battery storage…",
-      "url": "https://arxiv.org/abs/2612.25236",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-17T05:00:00+00:00",
