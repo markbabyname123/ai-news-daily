@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-18T01:09:21.298398+00:00",
+  "updated_at": "2026-12-18T02:55:47.374292+00:00",
   "articles": [
+    {
+      "id": "7746de6878ba",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-18T01:32:25+00:00",
+      "date_label": "Dec 18, 2026"
+    },
     {
       "id": "19a6b5fb8cba",
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -886,16 +896,6 @@
       "title": "Are we aligned yet?",
       "summary": "arXiv:2612.27075v1 Announce Type: new Abstract: Large language models (LLMs) are the first artifacts capable of producing open-ended, human-like language. A growing body of research suggests that their activation patterns can predict human neural responses. These findings are…",
       "url": "https://arxiv.org/abs/2612.27075",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "757b27e2f89f",
-      "title": "From Actions to Agents: Constructing canonical percept-action loops from causal models",
-      "summary": "arXiv:2612.27078v1 Announce Type: new Abstract: Characterizing natural and artificial systems in terms of their agential properties is an interdisciplinary challenge. Part of the difficulty is that, even for the same observable process, what we regard as the agent can depend on…",
-      "url": "https://arxiv.org/abs/2612.27078",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-17T05:00:00+00:00",
