@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-17T22:45:20.622157+00:00",
+  "updated_at": "2026-12-18T01:09:21.298398+00:00",
   "articles": [
+    {
+      "id": "19a6b5fb8cba",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-18T01:02:00+00:00",
+      "date_label": "Dec 18, 2026"
+    },
+    {
+      "id": "2a314de7e867",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-17T22:51:03+00:00",
+      "date_label": "Dec 17, 2026"
+    },
     {
       "id": "35b54e5f8243",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -876,26 +896,6 @@
       "title": "From Actions to Agents: Constructing canonical percept-action loops from causal models",
       "summary": "arXiv:2612.27078v1 Announce Type: new Abstract: Characterizing natural and artificial systems in terms of their agential properties is an interdisciplinary challenge. Part of the difficulty is that, even for the same observable process, what we regard as the agent can depend on…",
       "url": "https://arxiv.org/abs/2612.27078",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "7e550339402d",
-      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
-      "summary": "arXiv:2612.27096v1 Announce Type: new Abstract: Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable…",
-      "url": "https://arxiv.org/abs/2612.27096",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-17T05:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "e1ceb7162687",
-      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-      "summary": "arXiv:2612.27211v1 Announce Type: new Abstract: AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits…",
-      "url": "https://arxiv.org/abs/2612.27211",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-17T05:00:00+00:00",
