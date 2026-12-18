@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:57:40.181363+00:00",
+  "updated_at": "2026-12-18T20:47:57.028361+00:00",
   "articles": [
     {
       "id": "89e5ed66400d",
@@ -9,6 +9,16 @@
       "source": "TechCrunch AI",
       "category": "ChatGPT",
       "published_at": "2026-12-18T16:00:00+00:00",
+      "date_label": "Dec 18, 2026"
+    },
+    {
+      "id": "88f5bfc0a828",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-18T11:30:00+00:00",
       "date_label": "Dec 18, 2026"
     },
     {
@@ -886,16 +896,6 @@
       "title": "SkillZip Pro Max: Bridging the Last Gap from Skill Compression to Real Billing Cost Savings for Self-Evolving Agents",
       "summary": "arXiv:2612.28833v1 Announce Type: new Abstract: Self-evolving agents accumulate lessons and exceptions in reusable skills. SkillZip compresses repeated instructions within a skill, and SkillZip Pro extends this approach to progressively loaded file bundles while preserving…",
       "url": "https://arxiv.org/abs/2612.28833",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-18T05:00:00+00:00",
-      "date_label": "Dec 18, 2026"
-    },
-    {
-      "id": "6a3686956d8c",
-      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-      "summary": "arXiv:2612.28863v1 Announce Type: new Abstract: Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely…",
-      "url": "https://arxiv.org/abs/2612.28863",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-18T05:00:00+00:00",
