@@ -2,6 +2,16 @@
   "date": "2026-12-18",
   "articles": [
     {
+      "id": "bfb1dfb3f52a",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-18T05:00:13+00:00",
+      "date_label": "Dec 18, 2026"
+    },
+    {
       "id": "7746de6878ba",
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
       "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",

@@ -1110,6 +1110,36 @@
       "category": "OpenAI",
       "published_at": "2026-12-17T00:21:58+00:00",
       "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "a9e79e8ade0e",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "995fb32450b5",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "41ca1e71c1d1",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "date_label": "Dec 17, 2026"
     }
   ]
 }
