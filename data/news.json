@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:47:17.009282+00:00",
+  "updated_at": "2026-12-19T18:51:11.282938+00:00",
   "articles": [
     {
       "id": "d28fc1877bc1",
@@ -810,16 +810,6 @@
       "category": "Tools",
       "published_at": "2026-12-09T00:00:00+00:00",
       "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "ed1489c8631c",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-12-08T18:00:00+00:00",
-      "date_label": "Dec 08, 2026"
     }
   ]
 }
