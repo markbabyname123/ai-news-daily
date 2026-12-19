@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-19",
+  "articles": [
+    {
+      "id": "eea2e5520836",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-19T20:43:28+00:00",
+      "date_label": "Dec 19, 2026"
+    },
+    {
+      "id": "dee0a60b2519",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-19T20:05:57+00:00",
+      "date_label": "Dec 19, 2026"
+    }
+  ]
+}

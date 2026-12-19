@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-19T18:51:11.282938+00:00",
+  "updated_at": "2026-12-19T20:44:55.387138+00:00",
   "articles": [
+    {
+      "id": "eea2e5520836",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-19T20:43:28+00:00",
+      "date_label": "Dec 19, 2026"
+    },
+    {
+      "id": "dee0a60b2519",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-19T20:05:57+00:00",
+      "date_label": "Dec 19, 2026"
+    },
     {
       "id": "d28fc1877bc1",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -302,16 +322,6 @@
       "date_label": "Dec 17, 2026"
     },
     {
-      "id": "e8802cddc072",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-17T14:30:22+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
       "id": "ae3d9de5f0b5",
       "title": "These 10 charts show what changed in AI in 2026",
       "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and…",
@@ -319,16 +329,6 @@
       "source": "MIT Technology Review AI",
       "category": "Research",
       "published_at": "2026-12-17T09:40:09+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "c15a5e33bf07",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-17T04:53:24+00:00",
       "date_label": "Dec 17, 2026"
     },
     {
