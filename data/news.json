@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:52:55.507173+00:00",
+  "updated_at": "2026-12-20T10:43:18.348044+00:00",
   "articles": [
     {
       "id": "eea2e5520836",
@@ -789,16 +789,6 @@
       "source": "MIT Technology Review AI",
       "category": "Research",
       "published_at": "2026-12-09T14:22:13+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "d07834eb3d56",
-      "title": "How much water and electricity does AI use?",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI News",
-      "category": "ChatGPT",
-      "published_at": "2026-12-09T09:00:00+00:00",
       "date_label": "Dec 09, 2026"
     }
   ]
