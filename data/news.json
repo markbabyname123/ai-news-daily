@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-20T17:03:23.618782+00:00",
+  "updated_at": "2026-12-20T18:57:13.392354+00:00",
   "articles": [
+    {
+      "id": "3856b089fcb2",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-20T17:26:34+00:00",
+      "date_label": "Dec 20, 2026"
+    },
     {
       "id": "e31198c1f048",
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
@@ -308,16 +318,6 @@
       "url": "https://openai.com/index/global-post-election-report",
       "source": "OpenAI News",
       "category": "ChatGPT",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "1469eee72458",
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
       "published_at": "2026-12-17T17:00:00+00:00",
       "date_label": "Dec 17, 2026"
     },
@@ -749,16 +749,6 @@
       "source": "Hugging Face Blog",
       "category": "Tools",
       "published_at": "2026-12-09T19:14:53+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "9aaa3714ce73",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI News",
-      "category": "ChatGPT",
-      "published_at": "2026-12-09T18:00:00+00:00",
       "date_label": "Dec 09, 2026"
     }
   ]
