@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-20T21:02:02.760975+00:00",
+  "updated_at": "2026-12-20T22:55:15.820551+00:00",
   "articles": [
+    {
+      "id": "3c8ab643b440",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-20T21:48:42+00:00",
+      "date_label": "Dec 20, 2026"
+    },
+    {
+      "id": "4792c1bb8f4a",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-20T21:05:06+00:00",
+      "date_label": "Dec 20, 2026"
+    },
     {
       "id": "3856b089fcb2",
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -282,16 +302,6 @@
       "date_label": "Dec 17, 2026"
     },
     {
-      "id": "0cdb6ac63772",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person.",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-17T18:00:08+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
       "id": "ee706ac25855",
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "summary": "Open the original source for the full announcement, reporting and context.",
@@ -299,16 +309,6 @@
       "source": "Hugging Face Blog",
       "category": "Tools",
       "published_at": "2026-12-17T17:52:43+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "aa3ea7c82288",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "source": "TechCrunch AI",
-      "category": "Policy",
-      "published_at": "2026-12-17T17:42:57+00:00",
       "date_label": "Dec 17, 2026"
     },
     {

@@ -2,6 +2,26 @@
   "date": "2026-12-20",
   "articles": [
     {
+      "id": "3c8ab643b440",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-20T21:48:42+00:00",
+      "date_label": "Dec 20, 2026"
+    },
+    {
+      "id": "4792c1bb8f4a",
+      "title": "US Senate passes new chip export controls",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-20T21:05:06+00:00",
+      "date_label": "Dec 20, 2026"
+    },
+    {
       "id": "3856b089fcb2",
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
