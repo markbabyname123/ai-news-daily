@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:57:13.392354+00:00",
+  "updated_at": "2026-12-20T21:02:02.760975+00:00",
   "articles": [
     {
       "id": "3856b089fcb2",
@@ -740,16 +740,6 @@
       "category": "Tools",
       "published_at": "2026-12-10T00:00:00+00:00",
       "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "28093f77227e",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-12-09T19:14:53+00:00",
-      "date_label": "Dec 09, 2026"
     }
   ]
 }
