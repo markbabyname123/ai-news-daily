@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:59:06.574257+00:00",
+  "updated_at": "2026-12-20T14:56:18.531511+00:00",
   "articles": [
     {
       "id": "eea2e5520836",
@@ -769,26 +769,6 @@
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-09T16:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "9d71440dbde0",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former…",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Technology Review AI",
-      "category": "OpenAI",
-      "published_at": "2026-12-09T14:54:05+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "34ea868c5a2e",
-      "title": "Fraud prevention as a catalyst for growth",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process…",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published_at": "2026-12-09T14:22:13+00:00",
       "date_label": "Dec 09, 2026"
     }
   ]
