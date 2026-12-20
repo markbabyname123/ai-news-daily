@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-20T14:56:18.531511+00:00",
+  "updated_at": "2026-12-20T17:03:23.618782+00:00",
   "articles": [
+    {
+      "id": "e31198c1f048",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-20T16:10:00+00:00",
+      "date_label": "Dec 20, 2026"
+    },
     {
       "id": "eea2e5520836",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -309,16 +319,6 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-17T17:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "a12bc9dd0fdd",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-17T15:21:16+00:00",
       "date_label": "Dec 17, 2026"
     },
     {
@@ -759,16 +759,6 @@
       "source": "OpenAI News",
       "category": "ChatGPT",
       "published_at": "2026-12-09T18:00:00+00:00",
-      "date_label": "Dec 09, 2026"
-    },
-    {
-      "id": "8e6b1c07d0ac",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-12-09T16:00:00+00:00",
       "date_label": "Dec 09, 2026"
     }
   ]
