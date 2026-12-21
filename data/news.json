@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T07:36:24.512364+00:00",
+  "updated_at": "2026-12-21T09:12:39.319776+00:00",
   "articles": [
     {
       "id": "1502e7ab6d69",
@@ -699,16 +699,6 @@
       "source": "Hugging Face Blog",
       "category": "Tools",
       "published_at": "2026-12-10T09:18:08+00:00",
-      "date_label": "Dec 10, 2026"
-    },
-    {
-      "id": "4009cd96dd72",
-      "title": "Reconstructing molecular structures with AI",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-12-10T08:00:00+00:00",
       "date_label": "Dec 10, 2026"
     }
   ]
