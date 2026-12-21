@@ -2,6 +2,36 @@
   "date": "2026-12-21",
   "articles": [
     {
+      "id": "8beb6d76e9cf",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-21T20:14:47+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "6838d88b4047",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Pricing will remain the same for both models.",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-21T19:30:00+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "9ac25fc99c04",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune…",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review AI",
+      "category": "Research",
+      "published_at": "2026-12-21T19:26:41+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
       "id": "d750636f42c2",
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
