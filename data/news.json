@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-21T13:13:56.799573+00:00",
+  "updated_at": "2026-12-21T15:00:44.090814+00:00",
   "articles": [
+    {
+      "id": "2284c5388eab",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-21T14:52:36+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "5a897c624745",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-21T14:34:10+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "9935b53850ac",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "446ffdd3202a",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "7686e777aa82",
+      "title": "The next generation of game development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-21T05:44:00+00:00",
+      "date_label": "Dec 21, 2026"
+    },
     {
       "id": "4db12deb192d",
       "title": "Consilient persona induction from observed behaviour for user simulation by language models",
@@ -846,56 +896,6 @@
       "title": "Incoherent Feedback: Eliminating Residual-Stream Massive Activations in Orthogonalized Pretraining",
       "summary": "arXiv:2612.31016v1 Announce Type: new Abstract: Even when every trunk matrix of a 9B Mixtureof-Experts Transformer uses rotation-equivariant Muon, one late-layer residual coordinate still absorbs nearly half of the final normalization input energy because embeddings and the…",
       "url": "https://arxiv.org/abs/2612.31016",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "c2be354b63c3",
-      "title": "Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning",
-      "summary": "arXiv:2612.31018v1 Announce Type: new Abstract: Kahneman's distinction between automatic System~1 and deliberative System 2 reasoning offers a unifying, functional frame for three open problems in ethical AI: measuring what large language models do, verifying when their…",
-      "url": "https://arxiv.org/abs/2612.31018",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "3ecd7e824634",
-      "title": "Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News",
-      "summary": "arXiv:2612.31028v1 Announce Type: new Abstract: Newsrooms are experimenting with audience-facing artificial intelligence (AI), yet little is known about how such applications, for instance, digital journalistic agents, should be designed. We contrast two alternative logics of…",
-      "url": "https://arxiv.org/abs/2612.31028",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "2f1958ee7bc3",
-      "title": "Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression",
-      "summary": "arXiv:2612.31030v1 Announce Type: new Abstract: Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same time, while minimising the misfit between the model and the data. Symbolic regression performs…",
-      "url": "https://arxiv.org/abs/2612.31030",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "8a9267edc6c0",
-      "title": "Think Smarter, Focus Wisely: Adaptive Cognitive Allocation for LLM Reasoning",
-      "summary": "arXiv:2612.31065v1 Announce Type: new Abstract: Encouraging longer chains of thought is a common design practice for improving LLM reasoning. However, recent studies show that thinking more can backfire. In response, prior studies have typically employed augmented reasoning…",
-      "url": "https://arxiv.org/abs/2612.31065",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "0b073d60fe2b",
-      "title": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
-      "summary": "arXiv:2612.31107v1 Announce Type: new Abstract: Knowledge edits should change a requested behavior without perturbing unrelated behavior, yet a low-rank adapter can alter broad internal directions despite updating few parameters. We introduce SAE-Locked LoRA, which uses a frozen…",
-      "url": "https://arxiv.org/abs/2612.31107",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-21T05:00:00+00:00",
