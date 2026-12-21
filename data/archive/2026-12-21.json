@@ -2,6 +2,16 @@
   "date": "2026-12-21",
   "articles": [
     {
+      "id": "b7ae0ce2c9fb",
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-21T16:42:11+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
       "id": "2284c5388eab",
       "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
       "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
