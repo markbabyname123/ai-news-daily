@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-21T16:57:17.331804+00:00",
+  "updated_at": "2026-12-21T18:58:45.376374+00:00",
   "articles": [
+    {
+      "id": "d750636f42c2",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-21T18:13:37+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "67626c11204e",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "81af4077ca01",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-21T18:05:35+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "44145d9c26ab",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-21T17:42:29+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "52890464b930",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "8523379bf222",
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-21T17:00:00+00:00",
+      "date_label": "Dec 21, 2026"
+    },
     {
       "id": "b7ae0ce2c9fb",
       "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
@@ -838,66 +898,6 @@
       "url": "https://arxiv.org/abs/2612.30897",
       "source": " arXiv AI",
       "category": "Startups",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "03010275b84b",
-      "title": "AION: Agentic Intent-Driven Orchestration for AI-Native 6G",
-      "summary": "arXiv:2612.30927v1 Announce Type: new Abstract: Zero-touch management of 6G services requires reconciling the intents of service customers, service providers, and network operators across technological and administrative domains. Intent translation alone, however, does not…",
-      "url": "https://arxiv.org/abs/2612.30927",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "a3abdb8e8e60",
-      "title": "UREA: Read Like a Chemist, Commit Like a Compiler",
-      "summary": "arXiv:2612.30952v1 Announce Type: new Abstract: Chemical synthesis papers distribute reaction details across schemes, tables, captions, and experimental procedures, making faithful automated extraction difficult. We present UREA (UREA Reaction Extracting Agent), an agentic…",
-      "url": "https://arxiv.org/abs/2612.30952",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "1fb65c9dd05e",
-      "title": "Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization",
-      "summary": "arXiv:2612.30959v1 Announce Type: new Abstract: Direct Preference Optimization (DPO) and its uncertainty-aware variants assume the preference label attached to each response pair is correct. In real-world alignment corpora and automated pipelines, however, label corruption is…",
-      "url": "https://arxiv.org/abs/2612.30959",
-      "source": " arXiv AI",
-      "category": "Policy",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "3c908489b132",
-      "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
-      "summary": "arXiv:2612.30989v1 Announce Type: new Abstract: Large language models are increasingly deployed as collaborative partners in the clinical domain, supporting clinicians through interaction. Yet their evaluation often relies on MedQA-style benchmarks that assess LLM knowledge in…",
-      "url": "https://arxiv.org/abs/2612.30989",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "2c9a960a8064",
-      "title": "Exact, Batch-Invariant and Fast Test-Time Query Optimization for Late-Interaction Retrieval",
-      "summary": "arXiv:2612.31005v1 Announce Type: new Abstract: Test-time query optimization (TTO) refines a query embedding with a few gradient steps against a frozen candidate pool. With late-interaction retrievers, the outcome depends on how each step's scans are executed: TF32 tensor cores…",
-      "url": "https://arxiv.org/abs/2612.31005",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-21T05:00:00+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "01c958a8c37f",
-      "title": "Where Should Observations Enter? Dual-Path Integration for Continuing Sensing with Recurrent Gaussian States",
-      "summary": "arXiv:2612.31009v1 Announce Type: new Abstract: Reconstructing dense unsteady flow fields from sparse measurements near an object is an underdetermined inverse problem, as most of the field is never directly observed. A common latent-state design for sparse flow reconstruction…",
-      "url": "https://arxiv.org/abs/2612.31009",
-      "source": " arXiv AI",
-      "category": "Research",
       "published_at": "2026-12-21T05:00:00+00:00",
       "date_label": "Dec 21, 2026"
     }
