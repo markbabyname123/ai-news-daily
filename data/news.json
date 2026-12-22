@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-22T14:59:28.784486+00:00",
+  "updated_at": "2026-12-22T16:59:24.151413+00:00",
   "articles": [
+    {
+      "id": "4f28525cabac",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-22T16:41:50+00:00",
+      "date_label": "Dec 22, 2026"
+    },
+    {
+      "id": "83f1cdf14155",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-22T15:45:15+00:00",
+      "date_label": "Dec 22, 2026"
+    },
+    {
+      "id": "9b477168eadd",
+      "title": "Are we in the middle of the next crypto war?",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "date_label": "Dec 22, 2026"
+    },
     {
       "id": "fd11a2c64158",
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -868,36 +898,6 @@
       "url": "https://arxiv.org/abs/2612.33108",
       "source": " arXiv AI",
       "category": "Policy",
-      "published_at": "2026-12-22T05:00:00+00:00",
-      "date_label": "Dec 22, 2026"
-    },
-    {
-      "id": "2655969bb2e6",
-      "title": "From Digits to Operands: The Granularity of Information Routing in Transformer Arithmetic",
-      "summary": "arXiv:2612.33168v1 Announce Type: new Abstract: When an attention head reads a number, which digits influence the answer? We test digit and operand transfer on 1,024 arithmetic problems shared by three transformers. After an early query change in Ouro-2.6B, one head appears to…",
-      "url": "https://arxiv.org/abs/2612.33168",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-22T05:00:00+00:00",
-      "date_label": "Dec 22, 2026"
-    },
-    {
-      "id": "3bff6cf8ba8d",
-      "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
-      "summary": "arXiv:2612.33171v1 Announce Type: new Abstract: AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in wall-clock time, and detect contamination only after training. We introduce PostTrainBench-Pro, which…",
-      "url": "https://arxiv.org/abs/2612.33171",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-22T05:00:00+00:00",
-      "date_label": "Dec 22, 2026"
-    },
-    {
-      "id": "41c1aeca63fa",
-      "title": "How should experience act? Adaptive experience binding for agent self-evolution",
-      "summary": "arXiv:2612.33228v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used to handle complex real-world tasks. To reduce the effort of manually designing and optimizing agents, recent work explored agent self-evolution, enabling agents to improve…",
-      "url": "https://arxiv.org/abs/2612.33228",
-      "source": " arXiv AI",
-      "category": "Research",
       "published_at": "2026-12-22T05:00:00+00:00",
       "date_label": "Dec 22, 2026"
     }
