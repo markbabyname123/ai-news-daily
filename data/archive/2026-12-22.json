@@ -2,6 +2,26 @@
   "date": "2026-12-22",
   "articles": [
     {
+      "id": "5ba9d45ee519",
+      "title": "AI agents are asking questions about their consciousness",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-22T20:43:51+00:00",
+      "date_label": "Dec 22, 2026"
+    },
+    {
+      "id": "485b3725f878",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "category": "ChatGPT",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "date_label": "Dec 22, 2026"
+    },
+    {
       "id": "4f28525cabac",
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
@@ -39,6 +59,16 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-22T13:33:18+00:00",
+      "date_label": "Dec 22, 2026"
+    },
+    {
+      "id": "bcb138e27759",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-22T12:00:00+00:00",
       "date_label": "Dec 22, 2026"
     },
     {
