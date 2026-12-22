@@ -1080,6 +1080,26 @@
       "category": "Startups",
       "published_at": "2026-12-21T01:00:00+00:00",
       "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "8d12fe1fc953",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "7bcfd617ed67",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "date_label": "Dec 21, 2026"
     }
   ]
 }
