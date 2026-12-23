@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:00:32.076378+00:00",
+  "updated_at": "2026-12-23T13:48:52.122192+00:00",
   "articles": [
     {
       "id": "d65a5b447cc5",
@@ -162,6 +162,16 @@
       "date_label": "Dec 21, 2026"
     },
     {
+      "id": "67626c11204e",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
       "id": "81af4077ca01",
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
       "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
@@ -179,6 +189,16 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-21T17:42:29+00:00",
+      "date_label": "Dec 21, 2026"
+    },
+    {
+      "id": "52890464b930",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-21T17:08:49+00:00",
       "date_label": "Dec 21, 2026"
     },
     {
@@ -372,6 +392,36 @@
       "date_label": "Dec 18, 2026"
     },
     {
+      "id": "69748ed58227",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "date_label": "Dec 18, 2026"
+    },
+    {
+      "id": "26040c66e29c",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-17T19:24:18+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "ee706ac25855",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
       "id": "87588e29dd02",
       "title": "Global post-election report",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
@@ -398,6 +448,26 @@
       "url": "https://openai.com/business/customer-stories/perfectted",
       "source": "OpenAI News",
       "category": "ChatGPT",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "995fb32450b5",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "date_label": "Dec 17, 2026"
+    },
+    {
+      "id": "41ca1e71c1d1",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
       "published_at": "2026-12-17T00:00:00+00:00",
       "date_label": "Dec 17, 2026"
     },
@@ -432,6 +502,16 @@
       "date_label": "Dec 16, 2026"
     },
     {
+      "id": "b274f631b750",
+      "title": "Hugging Face Memo Series",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-16T12:20:44+00:00",
+      "date_label": "Dec 16, 2026"
+    },
+    {
       "id": "b9e09e746230",
       "title": "How Deutsche Telekom turns conversation into connection",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -448,6 +528,16 @@
       "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "source": "OpenAI News",
       "category": "OpenAI",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "date_label": "Dec 16, 2026"
+    },
+    {
+      "id": "21f8014500f7",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
       "published_at": "2026-12-16T00:00:00+00:00",
       "date_label": "Dec 16, 2026"
     },
@@ -469,6 +559,26 @@
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-15T18:00:00+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "b0322f4778df",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "a83e276b86e0",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-15T15:13:08+00:00",
       "date_label": "Dec 15, 2026"
     },
     {
@@ -499,6 +609,26 @@
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-15T06:00:00+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "1e8315f87eba",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "date_label": "Dec 15, 2026"
+    },
+    {
+      "id": "b8d15c129b89",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-15T00:00:00+00:00",
       "date_label": "Dec 15, 2026"
     },
     {
