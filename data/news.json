@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-24T17:16:13.364850+00:00",
+  "updated_at": "2026-12-24T22:55:07.139654+00:00",
   "articles": [
+    {
+      "id": "7e12c791861c",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-24T22:32:42+00:00",
+      "date_label": "Dec 24, 2026"
+    },
     {
       "id": "7d4a715e87ef",
       "title": "Why tech made us feel insane this year",
@@ -309,16 +319,6 @@
       "source": "Hugging Face Blog",
       "category": "Tools",
       "published_at": "2026-12-21T17:08:49+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "8523379bf222",
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-21T17:00:00+00:00",
       "date_label": "Dec 21, 2026"
     },
     {
