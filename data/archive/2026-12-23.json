@@ -22,6 +22,16 @@
       "date_label": "Dec 23, 2026"
     },
     {
+      "id": "1cc0345fc45a",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-23T18:12:10+00:00",
+      "date_label": "Dec 23, 2026"
+    },
+    {
       "id": "a04b944b7d21",
       "title": "See the data behind our investigation of deaths at the border",
       "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We…",
@@ -56,6 +66,16 @@
       "title": "Animating worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "date_label": "Dec 23, 2026"
+    },
+    {
+      "id": "4fab33da7871",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-23T00:00:00+00:00",

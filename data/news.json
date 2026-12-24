@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:22:21.378409+00:00",
+  "updated_at": "2026-12-24T08:51:59.979503+00:00",
   "articles": [
     {
       "id": "e9de73f7f78d",
@@ -19,6 +19,16 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-23T18:51:10+00:00",
+      "date_label": "Dec 23, 2026"
+    },
+    {
+      "id": "1cc0345fc45a",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-23T18:12:10+00:00",
       "date_label": "Dec 23, 2026"
     },
     {
@@ -56,6 +66,16 @@
       "title": "Animating worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "category": "OpenAI",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "date_label": "Dec 23, 2026"
+    },
+    {
+      "id": "4fab33da7871",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-23T00:00:00+00:00",
@@ -292,16 +312,6 @@
       "date_label": "Dec 21, 2026"
     },
     {
-      "id": "5a897c624745",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch AI",
-      "category": "OpenAI",
-      "published_at": "2026-12-21T14:34:10+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
       "id": "9935b53850ac",
       "title": "Introducing OpenAI Voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
@@ -332,20 +342,20 @@
       "date_label": "Dec 21, 2026"
     },
     {
-      "id": "7bcfd617ed67",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "id": "8d12fe1fc953",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-21T00:00:00+00:00",
       "date_label": "Dec 21, 2026"
     },
     {
-      "id": "8d12fe1fc953",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "id": "7bcfd617ed67",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-21T00:00:00+00:00",
@@ -382,10 +392,10 @@
       "date_label": "Dec 18, 2026"
     },
     {
-      "id": "30bc467cf00a",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "id": "cafa28babd98",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-18T00:00:00+00:00",
@@ -412,10 +422,10 @@
       "date_label": "Dec 18, 2026"
     },
     {
-      "id": "cafa28babd98",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "url": "https://openai.com/business/customer-stories/qodo",
+      "id": "30bc467cf00a",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-18T00:00:00+00:00",
@@ -712,20 +722,20 @@
       "date_label": "Dec 14, 2026"
     },
     {
-      "id": "cf43bdf13289",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "id": "5410625b4f9d",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-14T00:00:00+00:00",
       "date_label": "Dec 14, 2026"
     },
     {
-      "id": "5410625b4f9d",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "id": "cf43bdf13289",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI News",
       "category": "OpenAI",
       "published_at": "2026-12-14T00:00:00+00:00",
