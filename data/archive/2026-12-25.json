@@ -2,6 +2,16 @@
   "date": "2026-12-25",
   "articles": [
     {
+      "id": "fb66b7d2b18a",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-25T23:25:29+00:00",
+      "date_label": "Dec 25, 2026"
+    },
+    {
       "id": "f3bc297e3678",
       "title": "(Why) Are AI Models Dishonest?",
       "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which…",

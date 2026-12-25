@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-25T19:50:19.554535+00:00",
+  "updated_at": "2026-12-25T23:59:55.013342+00:00",
   "articles": [
+    {
+      "id": "fb66b7d2b18a",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "published_at": "2026-12-25T23:25:29+00:00",
+      "date_label": "Dec 25, 2026"
+    },
     {
       "id": "f3bc297e3678",
       "title": "(Why) Are AI Models Dishonest?",
@@ -886,16 +896,6 @@
       "title": "Modelling Trust through Interaction: Value-Based Reasoning for Trust Evaluation",
       "summary": "arXiv:2612.39527v1 Announce Type: new Abstract: Trust in multi-agent systems is often represented as a single reputation score, obscuring its task-dependent, relational, and belief-based nature. This paper introduces a formal framework for modelling trust through repeated…",
       "url": "https://arxiv.org/abs/2612.39527",
-      "source": " arXiv AI",
-      "category": "Research",
-      "published_at": "2026-12-25T05:00:00+00:00",
-      "date_label": "Dec 25, 2026"
-    },
-    {
-      "id": "b2c0d7455e68",
-      "title": "ChromaMirrorHub and CycleARC: Geometric, Chromatic, and Forward-Inverse Inductive Biases for Pure-Scratch Visual Abstract Reasoning",
-      "summary": "arXiv:2612.39531v1 Announce Type: new Abstract: Pure-neural models trained from scratch on ARC-AGI-1 and ARC-AGI-2 offer a compact alternative to frontier LLMs, yet single-grid task-token models hide hundreds of millions of per-puzzle embedding parameters and overfit few-shot…",
-      "url": "https://arxiv.org/abs/2612.39531",
       "source": " arXiv AI",
       "category": "Research",
       "published_at": "2026-12-25T05:00:00+00:00",
