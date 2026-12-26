@@ -2,6 +2,16 @@
   "date": "2026-12-26",
   "articles": [
     {
+      "id": "4323d7f063e5",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-26T18:25:12+00:00",
+      "date_label": "Dec 26, 2026"
+    },
+    {
       "id": "ebf483e09d04",
       "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
       "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including…",
