@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-26T18:52:15.113357+00:00",
+  "updated_at": "2026-12-26T23:40:49.225120+00:00",
   "articles": [
+    {
+      "id": "0f9f14b037ed",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-26T21:30:32+00:00",
+      "date_label": "Dec 26, 2026"
+    },
     {
       "id": "4323d7f063e5",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -888,16 +898,6 @@
       "url": "https://arxiv.org/abs/2612.40894",
       "source": " arXiv AI",
       "category": "Policy",
-      "published_at": "2026-12-26T05:00:00+00:00",
-      "date_label": "Dec 26, 2026"
-    },
-    {
-      "id": "981c49abfcc2",
-      "title": "Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning",
-      "summary": "arXiv:2612.40912v1 Announce Type: new Abstract: Diffusion policies are promising for cooperative multi-agent reinforcement learning (MARL) because they can represent multimodal joint action distributions. However, existing methods supervise only the final executed action,…",
-      "url": "https://arxiv.org/abs/2612.40912",
-      "source": " arXiv AI",
-      "category": "Research",
       "published_at": "2026-12-26T05:00:00+00:00",
       "date_label": "Dec 26, 2026"
     }
