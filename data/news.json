@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-27T13:17:09.521225+00:00",
+  "updated_at": "2026-12-27T18:52:41.398572+00:00",
   "articles": [
+    {
+      "id": "feac6f0f4d6c",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-27T17:00:00+00:00",
+      "date_label": "Dec 27, 2026"
+    },
     {
       "id": "0f9f14b037ed",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -282,16 +292,6 @@
       "date_label": "Dec 21, 2026"
     },
     {
-      "id": "6838d88b4047",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "summary": "Pricing will remain the same for both models.",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-21T19:30:00+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
       "id": "9ac25fc99c04",
       "title": "Why biologists sense an AI reckoning ahead",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune…",
@@ -520,26 +520,6 @@
       "category": "Tools",
       "published_at": "2026-12-17T00:00:00+00:00",
       "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "7ab54a461168",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a…",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "c53bd663f882",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical…",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published_at": "2026-12-16T13:30:00+00:00",
-      "date_label": "Dec 16, 2026"
     }
   ]
 }
