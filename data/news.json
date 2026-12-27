@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:45:18.248849+00:00",
+  "updated_at": "2026-12-27T13:17:09.521225+00:00",
   "articles": [
     {
       "id": "0f9f14b037ed",
@@ -539,26 +539,6 @@
       "source": "MIT Technology Review AI",
       "category": "Research",
       "published_at": "2026-12-16T13:30:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "b252a38a2ae5",
-      "title": "Making data security an advantage in the AI era",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental…",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published_at": "2026-12-16T13:00:00+00:00",
-      "date_label": "Dec 16, 2026"
-    },
-    {
-      "id": "b274f631b750",
-      "title": "Hugging Face Memo Series",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-12-16T12:20:44+00:00",
       "date_label": "Dec 16, 2026"
     }
   ]
