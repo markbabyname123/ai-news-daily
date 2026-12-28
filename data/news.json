@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:33:11.587267+00:00",
+  "updated_at": "2026-12-28T19:01:30.857411+00:00",
   "articles": [
     {
       "id": "30bce7bad3c2",
@@ -459,36 +459,6 @@
       "source": "Hugging Face Blog",
       "category": "Tools",
       "published_at": "2026-12-17T19:24:18+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "ee706ac25855",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-12-17T17:52:43+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "87588e29dd02",
-      "title": "Global post-election report",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "url": "https://openai.com/index/global-post-election-report",
-      "source": "OpenAI News",
-      "category": "ChatGPT",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "date_label": "Dec 17, 2026"
-    },
-    {
-      "id": "ae3d9de5f0b5",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and…",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published_at": "2026-12-17T09:40:09+00:00",
       "date_label": "Dec 17, 2026"
     }
   ]
