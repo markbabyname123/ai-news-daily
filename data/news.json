@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-28T19:01:30.857411+00:00",
+  "updated_at": "2026-12-29T02:57:48.830551+00:00",
   "articles": [
+    {
+      "id": "107c36ddee9d",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-28T22:30:28+00:00",
+      "date_label": "Dec 28, 2026"
+    },
+    {
+      "id": "018aafb49a16",
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-28T21:27:00+00:00",
+      "date_label": "Dec 28, 2026"
+    },
+    {
+      "id": "54e26f838491",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-28T20:33:01+00:00",
+      "date_label": "Dec 28, 2026"
+    },
     {
       "id": "30bce7bad3c2",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -34,7 +64,7 @@
     {
       "id": "0f9f14b037ed",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "source": "TechCrunch AI",
       "category": "Startups",
@@ -232,26 +262,6 @@
       "date_label": "Dec 22, 2026"
     },
     {
-      "id": "9b477168eadd",
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-22T15:00:00+00:00",
-      "date_label": "Dec 22, 2026"
-    },
-    {
-      "id": "fd11a2c64158",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-22T13:33:18+00:00",
-      "date_label": "Dec 22, 2026"
-    },
-    {
       "id": "bcb138e27759",
       "title": "An update on OpenAI’s approach to safety cases",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
@@ -280,16 +290,6 @@
       "category": "OpenAI",
       "published_at": "2026-12-22T00:00:00+00:00",
       "date_label": "Dec 22, 2026"
-    },
-    {
-      "id": "d6a857fefe9d",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-21T21:55:48+00:00",
-      "date_label": "Dec 21, 2026"
     },
     {
       "id": "9ac25fc99c04",
@@ -400,66 +400,6 @@
       "category": "ChatGPT",
       "published_at": "2026-12-18T08:00:00+00:00",
       "date_label": "Dec 18, 2026"
-    },
-    {
-      "id": "cafa28babd98",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "date_label": "Dec 18, 2026"
-    },
-    {
-      "id": "d83a856607b5",
-      "title": "Market beyond your means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI News",
-      "category": "ChatGPT",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "date_label": "Dec 18, 2026"
-    },
-    {
-      "id": "5bd559d36208",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "source": "OpenAI News",
-      "category": "ChatGPT",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "date_label": "Dec 18, 2026"
-    },
-    {
-      "id": "30bc467cf00a",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "date_label": "Dec 18, 2026"
-    },
-    {
-      "id": "69748ed58227",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "date_label": "Dec 18, 2026"
-    },
-    {
-      "id": "26040c66e29c",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-12-17T19:24:18+00:00",
-      "date_label": "Dec 17, 2026"
     }
   ]
 }
