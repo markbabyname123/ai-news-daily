@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-30T11:53:35.573152+00:00",
+  "updated_at": "2026-12-30T19:32:02.078706+00:00",
   "articles": [
+    {
+      "id": "abdceff32b3e",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-30T15:27:00+00:00",
+      "date_label": "Dec 30, 2026"
+    },
     {
       "id": "6786eb116754",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -199,16 +209,6 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-23T18:51:10+00:00",
-      "date_label": "Dec 23, 2026"
-    },
-    {
-      "id": "1cc0345fc45a",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch AI",
-      "category": "Policy",
-      "published_at": "2026-12-23T18:12:10+00:00",
       "date_label": "Dec 23, 2026"
     },
     {
