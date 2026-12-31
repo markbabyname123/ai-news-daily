@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-31T17:54:37.100931+00:00",
+  "updated_at": "2026-12-31T23:37:27.423826+00:00",
   "articles": [
+    {
+      "id": "3e567ddae446",
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "date_label": "Dec 31, 2026"
+    },
+    {
+      "id": "6d27551caca9",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "category": "OpenAI",
+      "published_at": "2026-12-31T18:30:00+00:00",
+      "date_label": "Dec 31, 2026"
+    },
     {
       "id": "abdceff32b3e",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -19,6 +39,16 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-30T00:02:26+00:00",
+      "date_label": "Dec 30, 2026"
+    },
+    {
+      "id": "bd9980bea664",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-30T00:00:00+00:00",
       "date_label": "Dec 30, 2026"
     },
     {
@@ -190,26 +220,6 @@
       "category": "Research",
       "published_at": "2026-12-24T10:00:00+00:00",
       "date_label": "Dec 24, 2026"
-    },
-    {
-      "id": "e9de73f7f78d",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-23T22:19:38+00:00",
-      "date_label": "Dec 23, 2026"
-    },
-    {
-      "id": "0b064ee74d93",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch AI",
-      "category": "Startups",
-      "published_at": "2026-12-23T18:51:10+00:00",
-      "date_label": "Dec 23, 2026"
     },
     {
       "id": "a04b944b7d21",

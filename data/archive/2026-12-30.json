@@ -20,6 +20,16 @@
       "category": "Startups",
       "published_at": "2026-12-30T00:02:26+00:00",
       "date_label": "Dec 30, 2026"
+    },
+    {
+      "id": "bd9980bea664",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "date_label": "Dec 30, 2026"
     }
   ]
 }
