@@ -1,6 +1,16 @@
 {
-  "updated_at": "2027-01-01T16:41:51.993479+00:00",
+  "updated_at": "2027-01-01T23:38:08.154419+00:00",
   "articles": [
+    {
+      "id": "e6b9c48d9144",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "category": "Startups",
+      "published_at": "2027-01-01T18:00:00+00:00",
+      "date_label": "Jan 01, 2027"
+    },
     {
       "id": "3e567ddae446",
       "title": "AI is coming up with math that even experts find strange",
@@ -22,6 +32,16 @@
       "date_label": "Dec 31, 2026"
     },
     {
+      "id": "bd9980bea664",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "Open the original source for the full announcement, reporting and context.",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "category": "Tools",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "date_label": "Dec 31, 2026"
+    },
+    {
       "id": "abdceff32b3e",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
@@ -39,16 +59,6 @@
       "source": "TechCrunch AI",
       "category": "Startups",
       "published_at": "2026-12-30T00:02:26+00:00",
-      "date_label": "Dec 30, 2026"
-    },
-    {
-      "id": "bd9980bea664",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-12-30T00:00:00+00:00",
       "date_label": "Dec 30, 2026"
     },
     {
@@ -202,16 +212,6 @@
       "date_label": "Dec 24, 2026"
     },
     {
-      "id": "ffc4db7543a2",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "category": "ChatGPT",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "date_label": "Dec 24, 2026"
-    },
-    {
       "id": "aacc14d8104b",
       "title": "AI is giving people an extreme case of future shock",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a…",
@@ -300,36 +300,6 @@
       "category": "OpenAI",
       "published_at": "2026-12-22T00:00:00+00:00",
       "date_label": "Dec 22, 2026"
-    },
-    {
-      "id": "9ac25fc99c04",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune…",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Technology Review AI",
-      "category": "Research",
-      "published_at": "2026-12-21T19:26:41+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "67626c11204e",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-12-21T18:12:39+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "52890464b930",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "summary": "Open the original source for the full announcement, reporting and context.",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face Blog",
-      "category": "Tools",
-      "published_at": "2026-12-21T17:08:49+00:00",
-      "date_label": "Dec 21, 2026"
     }
   ]
 }
