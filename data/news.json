@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:55:19.235728+00:00",
+  "updated_at": "2027-01-01T16:41:51.993479+00:00",
   "articles": [
     {
       "id": "3e567ddae446",
@@ -329,16 +329,6 @@
       "source": "Hugging Face Blog",
       "category": "Tools",
       "published_at": "2026-12-21T17:08:49+00:00",
-      "date_label": "Dec 21, 2026"
-    },
-    {
-      "id": "9935b53850ac",
-      "title": "Introducing OpenAI Voyager",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "url": "https://openai.com/index/voyager",
-      "source": "OpenAI News",
-      "category": "OpenAI",
-      "published_at": "2026-12-21T14:00:00+00:00",
       "date_label": "Dec 21, 2026"
     }
   ]
